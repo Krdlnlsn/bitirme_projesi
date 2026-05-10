@@ -1,0 +1,200 @@
+Bitki,Soru,Kategori
+Domates,Domates tohumu ne zaman ekilir?,Ekim_Dikim
+Domates,Domates ekimi için en uygun ay hangisi?,Ekim_Dikim
+Domates,Domates fidelerini toprağa ne zaman dikmeliyim?,Ekim_Dikim
+Domates,Domates fidesi kaç cm arayla dikilir?,Ekim_Dikim
+Domates,Fideleri çok yakın diksem sorun olur mu?,Ekim_Dikim
+Domates,Domates fidesi ne kadar derine dikilmeli?,Ekim_Dikim
+Domates,Saksıya domates dikmek için nelere dikkat etmeliyim?,Ekim_Dikim
+Domates,Domates ekerken destek çubuğu koymalı mıyım?,Ekim_Dikim
+Domates,Domates tohumu direkt toprağa ekilir mi?,Ekim_Dikim
+Domates,Fide mi yoksa tohum mu ekmek daha iyi?,Ekim_Dikim
+
+Patates,Patates ne zaman ekilir?,Ekim_Dikim
+Patates,Patates ekimi hangi ayda yapılır?,Ekim_Dikim
+Patates,Patates tohumları nasıl ekilmeli?,Ekim_Dikim
+Patates,Patates ekerken gözler yukarı mı bakmalı?,Ekim_Dikim
+Patates,Patatesler arası mesafe ne kadar olmalı?,Ekim_Dikim
+Patates,Patates çok derine ekilir mi?,Ekim_Dikim
+Patates,Kışın patates ekilir mi?,Ekim_Dikim
+Patates,Patates ekmeden önce toprağı hazırlamak gerekir mi?,Ekim_Dikim
+Patates,Saksıda patates yetişir mi?,Ekim_Dikim
+Patates,Patates ekimi için en iyi yöntem nedir?,Ekim_Dikim
+
+Biber,Biber tohumu ne zaman ekilir?,Ekim_Dikim
+Biber,Biber fideleri ne zaman dışarı alınmalı?,Ekim_Dikim
+Biber,Biber fidesi bahçeye ne zaman dikilir?,Ekim_Dikim
+Biber,Biber kaç cm arayla dikilmeli?,Ekim_Dikim
+Biber,Saksıya biber nasıl dikilir?,Ekim_Dikim
+Biber,Biber ekimi için hava sıcaklığı önemli mi?,Ekim_Dikim
+Biber,Biber fidesi ekerken can suyu verilmeli mi?,Ekim_Dikim
+Biber,Biber tohumu evde çimlendirilir mi?,Ekim_Dikim
+Biber,Biber direkt toprağa ekilir mi?,Ekim_Dikim
+Biber,Biber ekmek için en uygun zaman nedir?,Ekim_Dikim
+
+Domates,Domates hangi toprağı sever?,Toprak_Gubre
+Domates,Domates için en iyi toprak türü nedir?,Toprak_Gubre
+Domates,Domatese ne zaman gübre verilir?,Toprak_Gubre
+Domates,Domates için hangi gübre kullanılmalı?,Toprak_Gubre
+Domates,Azotlu gübre domates için iyi midir?,Toprak_Gubre
+Domates,Domates toprağının pH değeri kaç olmalı?,Toprak_Gubre
+Domates,Organik gübre domatesi daha iyi büyütür mü?,Toprak_Gubre
+Domates,Domates toprağı nasıl hazırlanır?,Toprak_Gubre
+Domates,Kompost domates için uygun mu?,Toprak_Gubre
+Domates,Domates verimini artırmak için ne yapmalıyım?,Toprak_Gubre
+
+Patates,Patates hangi toprakta yetişir?,Toprak_Gubre
+Patates,Kumlu toprak patates için uygun mu?,Toprak_Gubre
+Patates,Patates ekmeden önce toprağa gübre atılır mı?,Toprak_Gubre
+Patates,Patates için en iyi gübre hangisi?,Toprak_Gubre
+Patates,Patates toprağı gevşek olmalı mı?,Toprak_Gubre
+Patates,Hayvan gübresi patates için uygun mu?,Toprak_Gubre
+Patates,Patatesin pH değeri kaç olmalı?,Toprak_Gubre
+Patates,Patates toprağı nasıl hazırlanmalı?,Toprak_Gubre
+Patates,Patates verimini artırmak için ne yapılır?,Toprak_Gubre
+Patates,Patates için organik gübre kullanılır mı?,Toprak_Gubre
+
+Biber,Biber hangi toprağı sever?,Toprak_Gubre
+Biber,Biber için en uygun toprak hangisi?,Toprak_Gubre
+Biber,Biber toprağının pH değeri kaç olmalı?,Toprak_Gubre
+Biber,Biber için hangi gübre kullanılır?,Toprak_Gubre
+Biber,Potasyum biber için gerekli mi?,Toprak_Gubre
+Biber,Biber toprağı nasıl hazırlanmalı?,Toprak_Gubre
+Biber,Biber verimini artırmak için ne yapılır?,Toprak_Gubre
+Biber,Organik gübre biber için uygun mu?,Toprak_Gubre
+Biber,Biber saksısındaki toprak nasıl olmalı?,Toprak_Gubre
+Biber,Biber için kompost kullanılır mı?,Toprak_Gubre
+
+Domates,Domates güneşi sever mi?,Isik_Ortam
+Domates,Domates gölgede yetişir mi?,Isik_Ortam
+Domates,Domates için ideal sıcaklık kaç derece?,Isik_Ortam
+Domates,Aşırı güneş domatese zarar verir mi?,Isik_Ortam
+Domates,Domates soğuğa dayanır mı?,Isik_Ortam
+Domates,Domates kaç saat güneş almalı?,Isik_Ortam
+Domates,Domates rüzgardan etkilenir mi?,Isik_Ortam
+Domates,Serada domates yetişir mi?,Isik_Ortam
+Domates,Domates don olayından etkilenir mi?,Isik_Ortam
+Domates,Domates için en uygun ortam nedir?,Isik_Ortam
+
+Patates,Patates güneşi sever mi?,Isik_Ortam
+Patates,Patates sıcağı sever mi?,Isik_Ortam
+Patates,Patates soğuğa dayanıklı mı?,Isik_Ortam
+Patates,Patates için ideal hava koşulları nedir?,Isik_Ortam
+Patates,Patates gölgede yetişir mi?,Isik_Ortam
+Patates,Patates dondan etkilenir mi?,Isik_Ortam
+Patates,Patates kaç derece sıcaklıkta yetişir?,Isik_Ortam
+Patates,Patates için en iyi ortam nedir?,Isik_Ortam
+Patates,Patates rüzgardan zarar görür mü?,Isik_Ortam
+Patates,Patates güneş almadan büyür mü?,Isik_Ortam
+
+Biber,Biber güneşi sever mi?,Isik_Ortam
+Biber,Biber kaç saat güneş almalı?,Isik_Ortam
+Biber,Biber için ideal sıcaklık nedir?,Isik_Ortam
+Biber,Biber çok sıcakta zarar görür mü?,Isik_Ortam
+Biber,Biber soğuğa dayanır mı?,Isik_Ortam
+Biber,Sera biberi için sıcaklık kaç olmalı?,Isik_Ortam
+Biber,Biber rüzgardan etkilenir mi?,Isik_Ortam
+Biber,Biber gölgede yetişir mi?,Isik_Ortam
+Biber,Biber için en uygun ortam nedir?,Isik_Ortam
+Biber,Biber dış mekanda yetişir mi?,Isik_Ortam
+
+Domates,Domates ne sıklıkla sulanmalı?,Sulama
+Domates,Domates her gün sulanır mı?,Sulama
+Domates,Domates fazla su ister mi?,Sulama
+Domates,Yapraklara su değmesi zararlı mı?,Sulama
+Domates,Domatese ne kadar su verilmeli?,Sulama
+Domates,Meyve verirken suyu artırmalı mıyım?,Sulama
+Domates,Domates sabah mı sulanmalı akşam mı?,Sulama
+Domates,Toprak kurudukça mı sulamalıyım?,Sulama
+Domates,Domates susuz kalırsa ne olur?,Sulama
+Domates,Domates için damla sulama uygun mu?,Sulama
+
+Patates,Patates ne zaman sulanmalı?,Sulama
+Patates,Patates çok su ister mi?,Sulama
+Patates,Patates kaç günde bir sulanır?,Sulama
+Patates,Yağmurdan sonra sulama gerekir mi?,Sulama
+Patates,Patates için damla sulama uygun mu?,Sulama
+Patates,Patates susuz kalırsa ne olur?,Sulama
+Patates,Patates fazla sulanırsa çürür mü?,Sulama
+Patates,Patates sabah mı sulanmalı?,Sulama
+Patates,Patates toprağı hep nemli mi olmalı?,Sulama
+Patates,Patates sularken nelere dikkat edilmeli?,Sulama
+
+Biber,Biber ne sıklıkla sulanmalı?,Sulama
+Biber,Biber sabah mı akşam mı sulanmalı?,Sulama
+Biber,Biber çok su ister mi?,Sulama
+Biber,Biber az sulanırsa ne olur?,Sulama
+Biber,Biber toprağı kurudukça mı sulanmalı?,Sulama
+Biber,Biber çiçekliyken çok sulanır mı?,Sulama
+Biber,Biber için damla sulama uygun mu?,Sulama
+Biber,Biber sularken nelere dikkat edilmeli?,Sulama
+Biber,Biber fazla sulanırsa ne olur?,Sulama
+Biber,Biber için ideal sulama nasıl olmalı?,Sulama
+
+ 
+
+Domates,Domates budaması nasıl yapılır?,Budama_Bakim
+Domates,Domateslerde koltuk alma nedir?,Budama_Bakim
+Domates,Domatesin koltuklarını almak gerekir mi?,Budama_Bakim
+Domates,Domates alt yaprakları kesilmeli mi?,Budama_Bakim
+Domates,Domatesin tepesi kesilir mi?,Budama_Bakim
+Domates,Domates budamazsam ne olur?,Budama_Bakim
+Domates,Domates dalları fazla olursa kesmeli miyim?,Budama_Bakim
+Domates,Domates daha çok meyve versin diye ne yapmalıyım?,Budama_Bakim
+Domates,Domates bağlamak gerekir mi?,Budama_Bakim
+Domates,Domates budaması ne zaman yapılmalı?,Budama_Bakim
+
+Patates,Patateste boğaz doldurma nedir?,Budama_Bakim
+Patates,Patatesin boğaz doldurma işlemi ne zaman yapılır?,Budama_Bakim
+Patates,Patates boğaz doldurmazsak ne olur?,Budama_Bakim
+Patates,Patates çapalama nasıl yapılır?,Budama_Bakim
+Patates,Patates yabani otları nasıl temizlenir?,Budama_Bakim
+Patates,Patates bakımında nelere dikkat edilmeli?,Budama_Bakim
+Patates,Patates bitkisi budanır mı?,Budama_Bakim
+Patates,Patatesin çiçekleri koparılmalı mı?,Budama_Bakim
+Patates,Patates daha verimli olması için ne yapılır?,Budama_Bakim
+Patates,Patates bakımında en önemli işlemler nelerdir?,Budama_Bakim
+
+Biber,Biber budaması nasıl yapılır?,Budama_Bakim
+Biber,Biberin tepe kesimi ne zaman yapılır?,Budama_Bakim
+Biber,Biber dalları kesilmeli mi?,Budama_Bakim
+Biber,Biber bitkisi budanır mı?,Budama_Bakim
+Biber,Biber daha çok meyve versin diye ne yapmalıyım?,Budama_Bakim
+Biber,Biber yaprakları seyreltilmeli mi?,Budama_Bakim
+Biber,Biber dalları kırılmasın diye ne yapılmalı?,Budama_Bakim
+Biber,Biber desteklenmeli mi?,Budama_Bakim
+Biber,Biber budaması ne zaman yapılmalı?,Budama_Bakim
+Biber,Biber bakımında nelere dikkat edilmeli?,Budama_Bakim
+
+Domates,Domates ne zaman hasat edilir?,Hasat
+Domates,Domatesin olgunlaştığını nasıl anlarım?,Hasat
+Domates,Domates kızarınca mı toplanır?,Hasat
+Domates,Domates dalından ne zaman koparılır?,Hasat
+Domates,Yeşil domates koparılır mı?,Hasat
+Domates,Domates hasadı kaç gün sürer?,Hasat
+Domates,Domatesleri makasla mı koparmalıyım?,Hasat
+Domates,Domates hasadı için en doğru zaman nedir?,Hasat
+Domates,Domates erken toplanırsa ne olur?,Hasat
+Domates,Domates çok beklerse bozulur mu?,Hasat
+
+Patates,Patates ne zaman hasat edilir?,Hasat
+Patates,Patatesin hazır olduğunu nasıl anlarız?,Hasat
+Patates,Patates hasadı hangi ayda yapılır?,Hasat
+Patates,Patates topraktan ne zaman çıkarılır?,Hasat
+Patates,Patates sökümü nasıl yapılır?,Hasat
+Patates,Patates erken hasat edilir mi?,Hasat
+Patates,Patates hasadı için toprak kuru olmalı mı?,Hasat
+Patates,Patateslerin büyüdüğünü nasıl anlarız?,Hasat
+Patates,Patates hasadı gecikirse ne olur?,Hasat
+Patates,Patates hasadı sırasında nelere dikkat edilmeli?,Hasat
+
+Biber,Biber ne zaman hasat edilir?,Hasat
+Biber,Biberin olgunlaştığı nasıl anlaşılır?,Hasat
+Biber,Biber kızarmadan toplanır mı?,Hasat
+Biber,Biber hasadı hangi ayda başlar?,Hasat
+Biber,Biber dalından nasıl koparılır?,Hasat
+Biber,Biber makasla mı kesilmeli?,Hasat
+Biber,Biber erken toplanırsa ne olur?,Hasat
+Biber,Biber dalında çok beklerse ne olur?,Hasat
+Biber,Biber hasadı ne kadar sürer?,Hasat
+Biber,Biber toplarken nelere dikkat edilmeli?,Hasat
