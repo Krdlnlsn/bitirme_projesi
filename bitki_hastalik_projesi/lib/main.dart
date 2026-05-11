@@ -636,6 +636,580 @@ class _AnalysisResultPageState extends State<AnalysisResultPage> {
     savedMessageCount = messages.length;
   }
 
+  void _showInfoDialog(String message, {bool isError = false}) {
+    showDialog(
+      context: context,
+      barrierDismissible: false,
+      builder: (BuildContext context) {
+        return Dialog(
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(20),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  padding: const EdgeInsets.all(14),
+                  decoration: BoxDecoration(
+                    color: isError ? Colors.orange.withOpacity(0.1) : primaryGreen.withOpacity(0.1),
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    isError ? Icons.warning_amber_rounded : Icons.check_circle_outline,
+                    color: isError ? Colors.orange : primaryGreen,
+                    size: 32,
+                  ),
+                ),
+                const SizedBox(height: 16),
+                Text(
+                  isError ? 'Uyarı' : 'Bilgi',
+                  style: const TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  message,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    color: Colors.black87,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 24),
+                SizedBox(
+                  width: double.infinity,
+                  child: ElevatedButton(
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: isError ? Colors.orange : primaryGreen,
+                      foregroundColor: Colors.white,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                    ),
+                    onPressed: () => Navigator.pop(context),
+                    child: const Text(
+                      'Kapat',
+                      style: TextStyle(fontWeight: FontWeight.w600, fontSize: 16),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
+  }
+
+  void manuelKaydet() {
+    if (!widget.yeniAnaliz) {
+      _showInfoDialog("Bu analiz zaten geçmişte kayıtlı.", isError: true);
+      return;
+    }
+
+    if (kaydedildi && currentAnaliz != null) {
+      if (messages.length == savedMessageCount) {
+        _showInfoDialog("Konuşmanın güncel hali zaten kayıtlı!", isError: true);
+        return;
+      }
+
+      currentAnaliz!.mesajlar = List<Map<String, dynamic>>.from(messages);
+      currentAnaliz!.save();
+      savedMessageCount = messages.length;
+
+      _showInfoDialog("Konuşma başarıyla güncellendi!");
+      return;
+    }
+
+    kaydetAnaliz();
+    kaydedildi = true;
+    savedMessageCount = messages.length;
+
+    _showInfoDialog("Konuşma başarıyla geçmişe kaydedildi!");
+  }
+
+  Future<void> sendMessage() async {
+    if (selectedMode.isEmpty) {
+      _showInfoDialog("Lütfen mesaj göndermeden önce Çiftçi veya Ziraat modunu seçiniz.", isError: true);
+      return;
+    }
+
+    String text = controller.text.trim();
+
+    if (text.isEmpty) return;
+
+    setState(() {
+      messages.add({
+        "role": "user",
+        "text": text,
+        "time": DateTime.now(),
+      });
+    });
+
+    controller.clear();
+    scrollToBottom();
+
+    try {
+      // BACKEND YÖNLENDİRMESİ VE JSON YAPISI EKLENDİ
+      String baseUrl = (selectedMode == "Çiftçi Modu")
+          ? "http://10.0.2.2:8000/analyze"  // Çiftçi Chatbot Portu
+          : "http://10.0.2.2:9000/analyze"; // Ziraat Mühendisi Chatbot Portu
+
+      final response = await dio.post(
+        baseUrl,
+        data: {
+          "text": text,
+          "disease_tag": widget.disease,
+        },
+      );
+
+      String answer = response.data["answer"];
+
+      setState(() {
+        messages.add({
+          "role": "bot",
+          "text": answer,
+          "time": DateTime.now(),
+        });
+      });
+
+      scrollToBottom();
+    } catch (e) {
+      setState(() {
+        messages.add({
+          "role": "bot",
+          "text": "Sunucu bağlantısı kurulamadı.",
+          "time": DateTime.now(),
+        });
+      });
+
+      scrollToBottom();
+    }
+  }
+
+  void scrollToBottom() {
+    Future.delayed(const Duration(milliseconds: 100), () {
+      if (scrollController.hasClients) {
+        scrollController.animateTo(
+          scrollController.position.maxScrollExtent,
+          duration: const Duration(milliseconds: 300),
+          curve: Curves.easeOut,
+        );
+      }
+    });
+  }
+
+  String formatTime(DateTime time) {
+    String h = time.hour.toString().padLeft(2, '0');
+    String m = time.minute.toString().padLeft(2, '0');
+    return "$h:$m";
+  }
+
+  Widget buildMessage(Map<String, dynamic> msg) {
+    bool isUser = msg["role"] == "user";
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 5),
+      child: Row(
+        mainAxisAlignment:
+        isUser ? MainAxisAlignment.end : MainAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.end,
+        children: [
+          if (!isUser)
+            const CircleAvatar(
+              radius: 14,
+              backgroundColor: primaryGreen,
+              child: Icon(
+                Icons.smart_toy,
+                color: Colors.white,
+                size: 16,
+              ),
+            ),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Container(
+              padding: const EdgeInsets.symmetric(
+                horizontal: 14,
+                vertical: 10,
+              ),
+              decoration: BoxDecoration(
+                color: isUser ? primaryGreen : Colors.white,
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    msg["text"],
+                    style: TextStyle(
+                      color: isUser ? Colors.white : Colors.black87,
+                      fontSize: 14,
+                      height: 1.4,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    formatTime(msg["time"]),
+                    style: TextStyle(
+                      fontSize: 10,
+                      color: isUser ? Colors.white70 : Colors.grey,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget modeButton(String title) {
+    bool active = selectedMode == title;
+
+    return GestureDetector(
+      onTap: () {
+        if (selectedMode == title) return;
+
+        setState(() {
+          selectedMode = title;
+
+          String welcomeText = "";
+
+          if (!isWelcomeMessageSent) {
+            if (title == "Çiftçi Modu") {
+              welcomeText = "Analiz tamamlandı. Çiftçi Modu aktif. Size pratik çözümler ve tarladaki uygulamalar konusunda nasıl yardımcı olabilirim?";
+            } else if (title == "Ziraat Modu") {
+              welcomeText = "Analiz tamamlandı. Ziraat Modu aktif. Size etken maddeler, hastalık döngüsü ve teknik detaylar konusunda nasıl yardımcı olabilirim?";
+            }
+
+            isWelcomeMessageSent = true;
+          } else {
+            if (title == "Çiftçi Modu") {
+              welcomeText = "Çiftçi Moduna geçiş yapıldı. Size pratik çözümler ve tarladaki uygulamalar konusunda nasıl yardımcı olabilirim?";
+            } else if (title == "Ziraat Modu") {
+              welcomeText = "Ziraat Moduna geçiş yapıldı. Size etken maddeler, hastalık döngüsü ve teknik detaylar konusunda nasıl yardımcı olabilirim?";
+            }
+          }
+
+          messages.add({
+            "role": "bot",
+            "text": welcomeText,
+            "time": DateTime.now(),
+          });
+
+          scrollToBottom();
+        });
+      },
+      child: Container(
+        padding: const EdgeInsets.symmetric(
+          horizontal: 18,
+          vertical: 10,
+        ),
+        decoration: BoxDecoration(
+          color: active ? primaryGreen : Colors.white.withOpacity(0.15),
+          borderRadius: BorderRadius.circular(30),
+          border: Border.all(
+            color: Colors.white24,
+          ),
+        ),
+        child: Text(
+          title,
+          style: TextStyle(
+            color: active ? Colors.white : Colors.white70,
+            fontWeight: FontWeight.w600,
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return WillPopScope(
+      onWillPop: () async {
+        guvenliKaydet();
+        return true;
+      },
+      child: Scaffold(
+        extendBodyBehindAppBar: true,
+        resizeToAvoidBottomInset: true,
+        appBar: AppBar(
+          title: const Text(
+            'Analiz Sonucu',
+            style: TextStyle(
+              color: Colors.white,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          backgroundColor: Colors.transparent,
+          elevation: 0,
+          centerTitle: true,
+          leading: IconButton(
+            icon: const Icon(
+              Icons.arrow_back,
+              color: Colors.white,
+            ),
+            onPressed: () {
+              guvenliKaydet();
+              Navigator.pop(context);
+            },
+          ),
+          actions: [
+            if (widget.yeniAnaliz)
+              IconButton(
+                icon: const Icon(
+                  Icons.save,
+                  color: Colors.white,
+                ),
+                tooltip: "Konuşmayı Kaydet",
+                onPressed: manuelKaydet,
+              ),
+          ],
+        ),
+        body: Stack(
+          children: [
+            Container(
+              decoration: const BoxDecoration(
+                image: DecorationImage(
+                  image: AssetImage('assets/images/bg6.jpeg'),
+                  fit: BoxFit.cover,
+                ),
+              ),
+            ),
+            Container(
+              color: darkGreen.withOpacity(0.78),
+            ),
+            SafeArea(
+              child: Column(
+                children: [
+                  Expanded(
+                    child: SingleChildScrollView(
+                      controller: scrollController,
+                      child: Column(
+                        children: [
+                          Padding(
+                            padding: const EdgeInsets.all(16),
+                            child: Column(
+                              children: [
+                                ClipRRect(
+                                  borderRadius: BorderRadius.circular(24),
+                                  child: Image.file(
+                                    widget.image,
+                                    height: 220,
+                                    width: double.infinity,
+                                    fit: BoxFit.cover,
+                                  ),
+                                ),
+                                const SizedBox(height: 18),
+                                Text(
+                                  widget.disease.toUpperCase(),
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                    fontSize: 28,
+                                    fontWeight: FontWeight.bold,
+                                    color: Colors.white,
+                                  ),
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  "%${widget.confidence.toStringAsFixed(1)} Güven Oranı",
+                                  style: const TextStyle(
+                                    fontSize: 18,
+                                    color: Colors.white70,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+
+                                if (widget.yeniAnaliz) ...[
+                                  const SizedBox(height: 18),
+                                  const Text(
+                                    "Cevap stili için lütfen bir mod seçiniz:",
+                                    style: TextStyle(
+                                      fontSize: 14,
+                                      color: Colors.white70,
+                                      fontWeight: FontWeight.w500,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 10),
+                                  Row(
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    children: [
+                                      modeButton("Çiftçi Modu"),
+                                      const SizedBox(width: 10),
+                                      modeButton("Ziraat Modu"),
+                                    ],
+                                  ),
+                                ],
+                              ],
+                            ),
+                          ),
+
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 12),
+                            child: ListView.builder(
+                              shrinkWrap: true,
+                              physics: const NeverScrollableScrollPhysics(),
+                              itemCount: messages.length,
+                              itemBuilder: (context, index) {
+                                return buildMessage(messages[index]);
+                              },
+                            ),
+                          ),
+                          const SizedBox(height: 10),
+                        ],
+                      ),
+                    ),
+                  ),
+
+                  if (widget.yeniAnaliz)
+                    SafeArea(
+                      top: false,
+                      child: Container(
+                        padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
+                        decoration: const BoxDecoration(
+                          color: Colors.white,
+                          boxShadow: [
+                            BoxShadow(
+                              blurRadius: 8,
+                              color: Colors.black12,
+                            )
+                          ],
+                        ),
+                        child: Row(
+                          children: [
+                            Expanded(
+                              child: TextField(
+                                controller: controller,
+                                onSubmitted: (_) => sendMessage(),
+                                decoration: InputDecoration(
+                                  hintText: "Sorunuzu yazınız",
+                                  filled: true,
+                                  fillColor: Colors.grey[100],
+                                  contentPadding: const EdgeInsets.symmetric(
+                                    horizontal: 14,
+                                    vertical: 12,
+                                  ),
+                                  border: OutlineInputBorder(
+                                    borderRadius: BorderRadius.circular(14),
+                                    borderSide: BorderSide.none,
+                                  ),
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            GestureDetector(
+                              onTap: sendMessage,
+                              child: Container(
+                                padding: const EdgeInsets.all(13),
+                                decoration: const BoxDecoration(
+                                  color: primaryGreen,
+                                  shape: BoxShape.circle,
+                                ),
+                                child: const Icon(
+                                  Icons.send,
+                                  color: Colors.white,
+                                ),
+                              ),
+                            )
+                          ],
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+//eski kod 12.05.2026 00.20
+/*class AnalysisResultPage extends StatefulWidget {
+  final File image;
+  final String disease;
+  final double confidence;
+  final bool yeniAnaliz;
+  final List<dynamic>? kayitliMesajlar;
+
+  const AnalysisResultPage({
+    super.key,
+    required this.image,
+    required this.disease,
+    required this.confidence,
+    this.yeniAnaliz = true,
+    this.kayitliMesajlar,
+  });
+
+  @override
+  State<AnalysisResultPage> createState() => _AnalysisResultPageState();
+}
+
+class _AnalysisResultPageState extends State<AnalysisResultPage> {
+  static const Color primaryGreen = Color(0xFF388E3C);
+  static const Color darkGreen = Color(0xFF1B5E20);
+
+  final Dio dio = Dio();
+  final TextEditingController controller = TextEditingController();
+  final ScrollController scrollController = ScrollController();
+
+  bool kaydedildi = false;
+  String selectedMode = "";
+  List<Map<String, dynamic>> messages = [];
+  bool isWelcomeMessageSent = false;
+
+  BitkiAnalizi? currentAnaliz;
+  int savedMessageCount = 0;
+
+  @override
+  void initState() {
+    super.initState();
+
+    if (!widget.yeniAnaliz && widget.kayitliMesajlar != null) {
+      messages = List<Map<String, dynamic>>.from(
+          widget.kayitliMesajlar!.map((e) => Map<String, dynamic>.from(e))
+      );
+      isWelcomeMessageSent = true;
+    }
+  }
+
+  void kaydetAnaliz() {
+    final box = Hive.box<BitkiAnalizi>('gecmisBox');
+
+    currentAnaliz = BitkiAnalizi()
+      ..imagePath = widget.image.path
+      ..hastalik = widget.disease
+      ..guvenOrani = widget.confidence
+      ..tarih = DateTime.now()
+      ..mesajlar = List<Map<String, dynamic>>.from(messages);
+
+    box.add(currentAnaliz!);
+  }
+
+  void guvenliKaydet() {
+    if (!widget.yeniAnaliz) return;
+
+    if (kaydedildi && currentAnaliz != null) {
+      if (messages.length != savedMessageCount) {
+        currentAnaliz!.mesajlar = List<Map<String, dynamic>>.from(messages);
+        currentAnaliz!.save();
+      }
+      return;
+    }
+
+    kaydetAnaliz();
+    kaydedildi = true;
+    savedMessageCount = messages.length;
+  }
+
   // YENİ EKLENEN: Ortada çıkan özel diyalog (açılır pencere) fonksiyonu
   void _showInfoDialog(String message, {bool isError = false}) {
     showDialog(
@@ -1132,207 +1706,8 @@ class _AnalysisResultPageState extends State<AnalysisResultPage> {
       ),
     );
   }
-}
-
-/*
-//  Analiz Sonucu Ekranı -API JSON Uyumlu
-class AnalysisResultPage extends StatefulWidget {
-  final File image;
-  final String disease;        // predictedDiseaseName
-  final double confidence;     // confidence
-  final String description;    // symptoms
-  final String advice;         // suggestedSolutions[0].description
-  final String reason;         // cause
-  final String donts;          // prevention
-  final bool yeniAnaliz;       // true = yeni analiz, false = sadece detay unutmaa
-
-  const AnalysisResultPage({
-    super.key,
-    required this.image,
-    required this.disease,
-    required this.confidence,
-    required this.description,
-    required this.advice,
-    required this.reason,
-    required this.donts,
-    this.yeniAnaliz = true,
-  });
-
-  @override
-  State<AnalysisResultPage> createState() => _AnalysisResultPageState();
-}
-
-class _AnalysisResultPageState extends State<AnalysisResultPage> {
-
-  bool kaydedildi = false;
-
-  static const Color primaryGreen = Color(0xFF388E3C);
-  static const Color accentColor = Color(0xFF81C784);
-  static const Color darkGreen = Color(0xFF1B5E20);
-
-  //  ANALİZİ KAYDET
-  void kaydetAnaliz() {
-    final box = Hive.box<BitkiAnalizi>('gecmisBox');
-
-    box.add(
-      BitkiAnalizi()
-        ..imagePath = widget.image.path
-        ..hastalik = widget.disease
-        ..guvenOrani = widget.confidence
-        ..semptomlar = widget.description
-        ..tedaviOnerisi = widget.advice
-        ..sebep = widget.reason
-        ..onlem = widget.donts
-        ..tarih = DateTime.now(),
-    );
-  }
-
-  // ÇİFT KAYDI ENGELLE
-  void guvenliKaydet() {
-    if (!widget.yeniAnaliz) return;
-    if (kaydedildi) return;
-
-    kaydetAnaliz();
-    kaydedildi = true;
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return WillPopScope(
-      onWillPop: () async {
-        guvenliKaydet();
-        return true;
-      },
-      child: Scaffold(
-        extendBodyBehindAppBar: true,
-        appBar: AppBar(
-          title: const Text(
-            'Analiz Sonucu',
-            style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
-          ),
-          backgroundColor: Colors.transparent,
-          elevation: 0,
-          centerTitle: true,
-          leading: IconButton(
-            icon: const Icon(Icons.arrow_back, color: Colors.white),
-            onPressed: () {
-              guvenliKaydet();
-              Navigator.pop(context);
-            },
-          ),
-        ),
-        body: Stack(
-          children: [
-            Container(
-              decoration: const BoxDecoration(
-                image: DecorationImage(
-                  image: AssetImage('assets/images/bg6.jpeg'),
-                  fit: BoxFit.cover,
-                ),
-              ),
-            ),
-            Container(color: darkGreen.withOpacity(0.75)),
-            SafeArea(
-              child: Padding(
-                padding: const EdgeInsets.all(16.0),
-                child: Column(
-                  children: [
-                    Expanded(
-                      child: SingleChildScrollView(
-                        child: Column(
-                          children: [
-                            ClipRRect(
-                              borderRadius: BorderRadius.circular(25),
-                              child: Image.file(
-                                widget.image,
-                                height: 240,
-                                width: double.infinity,
-                                fit: BoxFit.cover,
-                              ),
-                            ),
-                            const SizedBox(height: 20),
-                            Text(
-                              widget.disease.toUpperCase(),
-                              textAlign: TextAlign.center,
-                              style: const TextStyle(
-                                fontSize: 26,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.white,
-                              ),
-                            ),
-                            const SizedBox(height: 10),
-                            Text(
-                              "%${widget.confidence.toStringAsFixed(1)} Güven Oranı",
-                              style: const TextStyle(
-                                fontSize: 18,
-                                color: Colors.white70,
-                                fontWeight: FontWeight.w600,
-                              ),
-                            ),
-                            const SizedBox(height: 30),
-                            _infoCard(
-                              title: "Semptomlar",
-                              content: widget.description,
-                            ),
-                            const SizedBox(height: 20),
-                            _infoCard(
-                              title: "Tedavi Önerisi",
-                              content: widget.advice,
-                            ),
-                            const SizedBox(height: 20),
-                            _infoCard(
-                              title: "Korunma Yöntemleri",
-                              content: widget.donts,
-                            ),
-                            const SizedBox(height: 20),
-                            _infoCard(
-                              title: "Oluşma Sebebi",
-                              content: widget.reason,
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  //  Tekrarlanan Card Widget
-  Widget _infoCard({required String title, required String content}) {
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.all(18),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(22),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            title,
-            style: const TextStyle(
-              fontSize: 22,
-              fontWeight: FontWeight.bold,
-              color: primaryGreen,
-            ),
-          ),
-          const Divider(thickness: 2),
-          Text(
-            content,
-            style: const TextStyle(fontSize: 16, height: 1.5),
-          ),
-        ],
-      ),
-    );
-  }
 }*/
+
 
 class HistoryPage extends StatefulWidget {
   const HistoryPage({super.key});
