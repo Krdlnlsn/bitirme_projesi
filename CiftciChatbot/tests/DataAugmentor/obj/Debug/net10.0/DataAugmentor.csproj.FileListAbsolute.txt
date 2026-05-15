@@ -1,0 +1,14 @@
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\bin\Debug\net10.0\DataAugmentor.exe
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\bin\Debug\net10.0\DataAugmentor.deps.json
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\bin\Debug\net10.0\DataAugmentor.runtimeconfig.json
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\bin\Debug\net10.0\DataAugmentor.dll
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\bin\Debug\net10.0\DataAugmentor.pdb
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.AssemblyInfoInputs.cache
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.AssemblyInfo.cs
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.csproj.CoreCompileInputs.cache
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.dll
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\refint\DataAugmentor.dll
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.pdb
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\DataAugmentor.genruntimeconfig.cache
+C:\Users\casper\Desktop\chatbot\tests\DataAugmentor\obj\Debug\net10.0\ref\DataAugmentor.dll

@@ -1,0 +1,159 @@
+Text,Label
+neden oldu bu,NEDEN_ANALIZI
+niye oldu,NEDEN_ANALIZI
+sebebi ne,NEDEN_ANALIZI
+sebebi nedir,NEDEN_ANALIZI
+nereden geldi,NEDEN_ANALIZI
+nereden çıktı,NEDEN_ANALIZI
+kaynağı ne,NEDEN_ANALIZI
+nasıl oldu bu,NEDEN_ANALIZI
+ne sebep oldu,NEDEN_ANALIZI
+ne zaman başladı,NEDEN_ANALIZI
+neyin belirtisi,NEDEN_ANALIZI
+neden bu hale geldi,NEDEN_ANALIZI
+niye böyle oldu,NEDEN_ANALIZI
+bunun sebebi nedir,NEDEN_ANALIZI
+nereden kaynaklanıyor,NEDEN_ANALIZI
+nasıl çıktı bu,NEDEN_ANALIZI
+neden sarardı yapraklar,NEDEN_ANALIZI
+neden döküldü,NEDEN_ANALIZI
+neden küflendi,NEDEN_ANALIZI
+nasıl bulaştı,NEDEN_ANALIZI
+nereden bulaştı,NEDEN_ANALIZI
+neden bu kadar hızlı yayıldı,NEDEN_ANALIZI
+bu lekeler neden oluştu,NEDEN_ANALIZI
+neden böyle göründü,NEDEN_ANALIZI
+ne yüzden böyle oldu,NEDEN_ANALIZI
+hastalık nereden geldi,NEDEN_ANALIZI
+niye bu kadar çoğaldı,NEDEN_ANALIZI
+bu neden olur,NEDEN_ANALIZI
+neden bu bitkide oldu,NEDEN_ANALIZI
+böyle bir şey neden olur ki,NEDEN_ANALIZI
+nasıl başladı bu hastalık,NEDEN_ANALIZI
+bu hastalık nasıl çıkar,NEDEN_ANALIZI
+bunun nedeni neydi,NEDEN_ANALIZI
+ne yol açtı buna,NEDEN_ANALIZI
+neden bu kadar kötü oldu,NEDEN_ANALIZI
+ne yapmalıyım,COZUM
+ne yapayım,COZUM
+nasıl kurtarırım,COZUM
+çaresi nedir,COZUM
+yardım et,COZUM
+ne yapabilirim,COZUM
+nasıl düzeltebilirim,COZUM
+nasıl kurtarılır,COZUM
+nasıl tedavi edilir,COZUM
+ne yapılır bu durumda,COZUM
+nasıl geçer bu,COZUM
+nasıl düzelir,COZUM
+çözüm nedir,COZUM
+tedavi var mı,COZUM
+önlem ne almalıyım,COZUM
+toparlar mı bu bitki,COZUM
+kurtarabilirim bunu,COZUM
+düzeltebilir miyim,COZUM
+iyileşir mi,COZUM
+ne yapmam lazım,COZUM
+çare var mı,COZUM
+nasıl iyileştiririm,COZUM
+ne yapacağım,COZUM
+nasıl kurtaracağım,COZUM
+bitkiyi nasıl kurtarırım,COZUM
+hastalıktan nasıl kurtulur,COZUM
+bitkim ölüyor ne yapayım,COZUM
+acil ne yapmalıyım,COZUM
+hemen ne yapmalıyım,COZUM
+çabuk ne yapayım,COZUM
+bir an önce ne yapmalı,COZUM
+nasıl önlem alırım,COZUM
+çözüm önerisi nedir,COZUM
+bitkiyi nasıl kurtarabilirim,COZUM
+bu durumdan nasıl çıkabilirim,COZUM
+bu normal mi,DURUM_DEGERLENDIRME
+sorun var mı,DURUM_DEGERLENDIRME
+ciddi mi bu,DURUM_DEGERLENDIRME
+tehlikeli mi,DURUM_DEGERLENDIRME
+ölüyor mu bu bitki,DURUM_DEGERLENDIRME
+mahvoldu mu,DURUM_DEGERLENDIRME
+bitki kötü mü,DURUM_DEGERLENDIRME
+durum nedir,DURUM_DEGERLENDIRME
+ne kadar kötü,DURUM_DEGERLENDIRME
+normal mi bu görünüm,DURUM_DEGERLENDIRME
+kötü mü bu,DURUM_DEGERLENDIRME
+sıkıntı var mı,DURUM_DEGERLENDIRME
+neler oluyor bitkiye,DURUM_DEGERLENDIRME
+kurtulur mu bu bitki,DURUM_DEGERLENDIRME
+ne durumda bitki,DURUM_DEGERLENDIRME
+nasıl görünüyor sana göre,DURUM_DEGERLENDIRME
+iyi mi bu durum,DURUM_DEGERLENDIRME
+acaba bir şey var mı,DURUM_DEGERLENDIRME
+sanki sorun var gibi,DURUM_DEGERLENDIRME
+galiba bir şeyler var,DURUM_DEGERLENDIRME
+analiz et şunu,DURUM_DEGERLENDIRME
+hastalık var mı,DURUM_DEGERLENDIRME
+bu ciddi bir şey mi,DURUM_DEGERLENDIRME
+tehlike var mı,DURUM_DEGERLENDIRME
+bitkide sorun var mı,DURUM_DEGERLENDIRME
+normalden farklı mı,DURUM_DEGERLENDIRME
+ölür mü bu bitki,DURUM_DEGERLENDIRME
+gidiyor mu bu bitki,DURUM_DEGERLENDIRME
+bu ne kadar ilerliyor,DURUM_DEGERLENDIRME
+durum değerlendirmesi yap,DURUM_DEGERLENDIRME
+bu hastalık ne kadar tehlikeli,DURUM_DEGERLENDIRME
+bitkinin durumu nedir,DURUM_DEGERLENDIRME
+tarlanın durumu nasıl,DURUM_DEGERLENDIRME
+kötüye mi gidiyor,DURUM_DEGERLENDIRME
+hangi ilaç kullanayım,MUDAHALE_ILAC
+ne sıkayım,MUDAHALE_ILAC
+ilaç gerekli mi,MUDAHALE_ILAC
+ne atmalıyım,MUDAHALE_ILAC
+ilaç önerisi ver,MUDAHALE_ILAC
+hangi zehir kullanmalıyım,MUDAHALE_ILAC
+ne ilaç kullanayım,MUDAHALE_ILAC
+ilaçlamalı mıyım,MUDAHALE_ILAC
+ilaç lazım mı,MUDAHALE_ILAC
+fungisit lazım mı,MUDAHALE_ILAC
+pestisit öner,MUDAHALE_ILAC
+gübre atayım mı,MUDAHALE_ILAC
+kimyasal ilaç gerekir mi,MUDAHALE_ILAC
+sprey yapalım mı,MUDAHALE_ILAC
+akarisit kullanayım mı,MUDAHALE_ILAC
+bakterisit gerekiyor mu,MUDAHALE_ILAC
+ilaç adı söyle,MUDAHALE_ILAC
+hangi ilacı kullanayım,MUDAHALE_ILAC
+ne tür ilaç atmalıyım,MUDAHALE_ILAC
+ziraat ilacı öner,MUDAHALE_ILAC
+hangi tarım ilacı,MUDAHALE_ILAC
+ilaç tavsiyesi ver,MUDAHALE_ILAC
+ne zaman ilaçlamalıyım,MUDAHALE_ILAC
+kaç kez ilaç yapayım,MUDAHALE_ILAC
+ilaçlama yapayım mı,MUDAHALE_ILAC
+kimyasal atayım mı,MUDAHALE_ILAC
+zehir atayım mı,MUDAHALE_ILAC
+kükürt sıkayım mı,MUDAHALE_ILAC
+bakır ilaç lazım mı,MUDAHALE_ILAC
+mantar ilacı gerekiyor mu,MUDAHALE_ILAC
+ilaç almam gerekiyor mu,MUDAHALE_ILAC
+hangi kimyasalı kullanayım,MUDAHALE_ILAC
+ilaçlama yapmalı mıyım,MUDAHALE_ILAC
+tarım ilacı tavsiyesi,MUDAHALE_ILAC
+hangi ilacı sıksam geçer,MUDAHALE_ILAC
+ilaç programı lazım,MUDAHALE_ILAC
+ne tür bir kimyasal kullanmalı,MUDAHALE_ILAC
+bu hastalığa hangi ilaç iyi gelir,MUDAHALE_ILAC
+ilaçlama takvimi var mı,MUDAHALE_ILAC
+nasıl düzelir bu bitki,COZUM
+kurtarmak için ne yapmalı,COZUM
+iyileşmesi için bir yol var mı,COZUM
+acil müdahale ne olmalı,COZUM
+bitki elden gidiyor yardım,COZUM
+neden kurudu bu yapraklar,NEDEN_ANALIZI
+bu lekenin kaynağı ne olabilir,NEDEN_ANALIZI
+hastalık nasıl bulaşmış olabilir,NEDEN_ANALIZI
+hava durumundan mı oldu acaba,NEDEN_ANALIZI
+toprakla mı alakalı bu sorun,NEDEN_ANALIZI
+bitkinin hali ne böyle,DURUM_DEGERLENDIRME
+sence durum çok mu vahim,DURUM_DEGERLENDIRME
+tarlanın genel sağlığı nasıl,DURUM_DEGERLENDIRME
+bu belirtiler normal mi değil mi,DURUM_DEGERLENDIRME
+bitkiyi kaybediyor muyuz,DURUM_DEGERLENDIRME

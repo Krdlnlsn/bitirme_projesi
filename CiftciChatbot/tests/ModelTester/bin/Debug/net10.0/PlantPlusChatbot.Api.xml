@@ -1,0 +1,154 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PlantPlusChatbot.Api</name>
+    </assembly>
+    <members>
+        <member name="T:PlantPlusChatbot.Api.Controllers.AnalyzeController">
+            <summary>
+            Çiftçi soru analiz endpoint'leri — ML.NET tabanlı intent tespiti.
+            </summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Controllers.AnalyzeController.Analyze(PlantPlusChatbot.Api.Models.UserQuery)">
+            <summary>
+            Çiftçinin sorusunu ML.NET modeli ile analiz eder; hastalık bilgisini
+            ve çiftçi dostu Türkçe yanıtı döner.
+            </summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Controllers.AnalyzeController.GetMetrics">
+            <summary>Modelin güncel akademik performans metriklerini döner.</summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Controllers.AnalyzeController.SubmitFeedback(PlantPlusChatbot.Api.Models.FeedbackRequest)">
+            <summary>Hatalı sınıflandırmalar için geri bildirim toplar.</summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Data.DiseaseInfo">
+            <summary>
+            Bir hastalığın çiftçi dostu Türkçe yanıt setini tutar.
+            Python'daki DISEASE_DB değerlerinin C# karşılığı.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Data.DiseaseDatabase">
+            <summary>
+            Hastalık bilgi bankası ve etiket normalizasyon haritası.
+            Python'daki DISEASE_DB ve TAG_MAPPING sabitlerinin C# karşılığı.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Models.IntentInputData">
+            <summary>
+            ML.NET eğitim ve tahmin girdisi.
+            CSV'den yüklenen her satır bu yapıya eşlenir.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Models.IntentPrediction">
+            <summary>
+            ML.NET tahmin çıktısı.
+            PredictionEngine'in döndürdüğü model sonucu.
+            </summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Models.IntentPrediction.PredictedLabel">
+            <summary>Modelin tahmin ettiği intent etiketi</summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Models.IntentPrediction.Score">
+            <summary>
+            Her sınıf için olasılık skoru (softmax).
+            Dizinin sırası eğitim sırasındaki anahtar eşleşmesiyle belirlenir.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Models.IntentResponse">
+            <summary>
+            API yanıt modeli.
+            Python'daki IntentResponse Pydantic modeli ile birebir uyumlu JSON üretir.
+            JSON property isimleri snake_case — Python API ile geriye dönük uyumlu.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Models.UserQuery">
+            <summary>
+            Çiftçinin soru + kamera etiketi isteği.
+            Python'daki UserQuery Pydantic modeli ile birebir eşdeğer.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Services.DiseaseService">
+            <summary>
+            Gelen hastalık etiketini normalize eder ve veritabanından hastalık bilgisi döner.
+            Python'daki get_disease_info() fonksiyonunun C# karşılığı.
+            </summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.DiseaseService.GetDiseaseInfo(System.String)">
+            <summary>
+            Etiketi TAG_MAPPING ile normalize eder, ardından DISEASE_DB'den bilgi çeker.
+            Etiket bilinmiyorsa null döner.
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Services.MlIntentService">
+             <summary>
+             ML.NET tabanlı intent sınıflandırma servisi.
+             Uygulama başlangıcında modeli eğitir (veya diskten yükler),
+             ardından PredictionEngine aracılığıyla tahmin yapar.
+            
+             Pipeline: FeaturizeText → SdcaMaximumEntropy (Multiclass) → MapKeyToValue
+             </summary>
+        </member>
+        <member name="F:PlantPlusChatbot.Api.Services.MlIntentService.DisplayNames">
+            <summary>CSV etiketi → API'de kullanılan Türkçe gösterim adı</summary>
+        </member>
+        <member name="F:PlantPlusChatbot.Api.Services.MlIntentService.ReasoningTexts">
+            <summary>Intent kodu → insan dostu açıklama (reasoning metni)</summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.Initialize">
+            <summary>
+            Uygulama başlangıcında çağrılır.
+            Model varsa diskten yükler; yoksa eğitim verisinden eğitip kaydeder.
+            </summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.GetPipeline">
+            <summary>Eğitim pipeline'ını döner. CV ve Fit işlemlerinde ortak kullanılır.</summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.GetDetailedMetrics">
+            <summary>Live Cross-Validation yaparak detaylı akademik metrikler üretir.</summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.LogFeedback(System.String,System.String)">
+            <summary>Hatalı tahminleri ileriye dönük eğitim için loglar.</summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.DetectIntent(System.String)">
+            <summary>
+            Kullanıcı metninden intent ve confidence döner.
+            Kural 1: Tek kelime → DURUM_DEGERLENDIRME (model bypass)
+            Kural 2: Model tahmini + confidence
+            </summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.IsLowConfidence(System.Single)">
+            <summary>Güven skoru eşiğin altında mı?</summary>
+        </member>
+        <member name="M:PlantPlusChatbot.Api.Services.MlIntentService.ToDisplayName(System.String)">
+            <summary>
+            CSV etiketini API yanıtındaki Türkçe gösterim adına çevirir.
+            Örn: "COZUM" → "ÇÖZÜM"
+            </summary>
+        </member>
+        <member name="T:PlantPlusChatbot.Api.Settings.ChatbotSettings">
+            <summary>
+            appsettings.json → "ChatbotSettings" bölümüne bağlanan yapılandırma POCO'su.
+            URL konfigürasyonu ASP.NET Core'un yerleşik "Urls" anahtarı ile yapılır,
+            bu sınıf yalnızca uygulama düzeyi ayarları içerir.
+            </summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Settings.ChatbotSettings.ModelPath">
+            <summary>Eğitilmiş ML.NET modelinin kayıt/yükleme yolu (.zip)</summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Settings.ChatbotSettings.TrainingDataPath">
+            <summary>Intent eğitim verisi CSV dosyasının yolu</summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Settings.ChatbotSettings.LowConfidenceThreshold">
+            <summary>Bu değerin altındaki confidence "belirsiz" olarak işaretlenir</summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Settings.ChatbotSettings.DefaultFallbackIntent">
+            <summary>Hiç sinyal bulunamadığında dönen varsayılan intent</summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Settings.ChatbotSettings.DefaultFallbackConfidence">
+            <summary>Varsayılan intent için atanan confidence skoru</summary>
+        </member>
+        <member name="P:PlantPlusChatbot.Api.Settings.ChatbotSettings.RetrainOnMissingModel">
+            <summary>Model dosyası yoksa otomatik eğitim başlatılsın mı?</summary>
+        </member>
+    </members>
+</doc>

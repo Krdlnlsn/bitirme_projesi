@@ -1,0 +1,802 @@
+[
+  {
+    "id": "C-01",
+    "text": "Domateslerimde kahverengi lekelere ne yapayım?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.94,
+    "correct": true
+  },
+  {
+    "id": "C-02",
+    "text": "Bu hastalığa nasıl çözüm bulabilirim?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.97,
+    "correct": true
+  },
+  {
+    "id": "C-03",
+    "text": "Bitkimi kurtarmak için hangi adımları izlemeliyim?",
+    "expected": "ÇÖZÜM",
+    "predicted": "İLAÇ",
+    "confidence": 0.57,
+    "correct": false
+  },
+  {
+    "id": "C-04",
+    "text": "Yapraklardaki kurumaya karşı ne yapılması gerekir?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "C-05",
+    "text": "Bu sorunu çözmek için bana bir yol gösterir misiniz?",
+    "expected": "ÇÖZÜM",
+    "predicted": "DURUM",
+    "confidence": 0.79,
+    "correct": false
+  },
+  {
+    "id": "C-06",
+    "text": "kahverengiliklere ne yapıcam?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "C-07",
+    "text": "buna napıcaz usta?",
+    "expected": "ÇÖZÜM",
+    "predicted": "NEDEN",
+    "confidence": 0.52,
+    "correct": false
+  },
+  {
+    "id": "C-08",
+    "text": "yapraklar kurudu napim?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.43,
+    "correct": true
+  },
+  {
+    "id": "C-09",
+    "text": "domatesler hastalandı naapmam lazım?",
+    "expected": "ÇÖZÜM",
+    "predicted": "DURUM",
+    "confidence": 0.42,
+    "correct": false
+  },
+  {
+    "id": "C-10",
+    "text": "çaresi ne bunun?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.92,
+    "correct": true
+  },
+  {
+    "id": "C-11",
+    "text": "buna yapıcaklarım?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.45,
+    "correct": true
+  },
+  {
+    "id": "C-12",
+    "text": "bi hal çaresi?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.49,
+    "correct": true
+  },
+  {
+    "id": "C-13",
+    "text": "kurtarmanın yolu?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.41,
+    "correct": true
+  },
+  {
+    "id": "C-14",
+    "text": "ne etsek geçer bu?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.81,
+    "correct": true
+  },
+  {
+    "id": "C-15",
+    "text": "düzelmesi için?",
+    "expected": "ÇÖZÜM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.43,
+    "correct": true
+  },
+  {
+    "id": "C-16",
+    "text": "makineye mi vuralım söküp atalım mı?",
+    "expected": "ÇÖZÜM",
+    "predicted": "DURUM",
+    "confidence": 0.6,
+    "correct": false
+  },
+  {
+    "id": "C-17",
+    "text": "kurtulur mu sence bu saatten sonra?",
+    "expected": "ÇÖZÜM",
+    "predicted": "DURUM",
+    "confidence": 0.8,
+    "correct": false
+  },
+  {
+    "id": "C-18",
+    "text": "bitti bu tarla, yapacak bişey kaldı mı?",
+    "expected": "ÇÖZÜM",
+    "predicted": "DURUM",
+    "confidence": 0.48,
+    "correct": false
+  },
+  {
+    "id": "C-19",
+    "text": "buna okunmuş su mu dökek napak?",
+    "expected": "ÇÖZÜM",
+    "predicted": "DURUM",
+    "confidence": 0.93,
+    "correct": false
+  },
+  {
+    "id": "C-20",
+    "text": "kökünden sökmeden halledilir mi?",
+    "expected": "ÇÖZÜM",
+    "predicted": "NEDEN",
+    "confidence": 0.8,
+    "correct": false
+  },
+  {
+    "id": "N-01",
+    "text": "Yapraklardaki bu sararmanın sebebi nedir?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "N-02",
+    "text": "Bitkimin hastalanmasına ne yol açmış olabilir?",
+    "expected": "NEDEN",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.63,
+    "correct": false
+  },
+  {
+    "id": "N-03",
+    "text": "Bu lekeler neden ortaya çıkıyor?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "N-04",
+    "text": "Hastalığın kaynağı hava durumu mu?",
+    "expected": "NEDEN",
+    "predicted": "DURUM",
+    "confidence": 0.94,
+    "correct": false
+  },
+  {
+    "id": "N-05",
+    "text": "Domateslerimde bu durumun oluşma nedeni ne olabilir?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.78,
+    "correct": true
+  },
+  {
+    "id": "N-06",
+    "text": "niye oldu bu?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "N-07",
+    "text": "nerden geldi bu illet?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.97,
+    "correct": true
+  },
+  {
+    "id": "N-08",
+    "text": "sebebi ne bunun usta?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "N-09",
+    "text": "neden kurudu bu yapraklar?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "N-10",
+    "text": "hastalıgın sebebi ne ola ki?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "N-11",
+    "text": "havadan mı topraktan mı?",
+    "expected": "NEDEN",
+    "predicted": "İLAÇ",
+    "confidence": 0.75,
+    "correct": false
+  },
+  {
+    "id": "N-12",
+    "text": "suçlusu ne bunun?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.5,
+    "correct": true
+  },
+  {
+    "id": "N-13",
+    "text": "neyden kaynaklı?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.91,
+    "correct": true
+  },
+  {
+    "id": "N-14",
+    "text": "nereden bulaştı?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "N-15",
+    "text": "durduk yere niye böyle oldu?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.95,
+    "correct": true
+  },
+  {
+    "id": "N-16",
+    "text": "rüzgar mı çarptı bunu?",
+    "expected": "NEDEN",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.42,
+    "correct": false
+  },
+  {
+    "id": "N-17",
+    "text": "nazara mı geldi bu bitki ne oldu buna?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.65,
+    "correct": true
+  },
+  {
+    "id": "N-18",
+    "text": "dün iyiydi bugün noldu buna böyle?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.77,
+    "correct": true
+  },
+  {
+    "id": "N-19",
+    "text": "komsunun tarladan mı atladı bu?",
+    "expected": "NEDEN",
+    "predicted": "İLAÇ",
+    "confidence": 0.68,
+    "correct": false
+  },
+  {
+    "id": "N-20",
+    "text": "kimin ahını aldık da böyle oldu?",
+    "expected": "NEDEN",
+    "predicted": "NEDEN",
+    "confidence": 0.87,
+    "correct": true
+  },
+  {
+    "id": "D-01",
+    "text": "Bitkimin mevcut durumu hakkında bilgi verir misiniz?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "D-02",
+    "text": "Bu belirtiler ciddi bir hastalığın işareti mi?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.84,
+    "correct": true
+  },
+  {
+    "id": "D-03",
+    "text": "Tarlanın genel sağlık durumu sizce nasıl görünüyor?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.95,
+    "correct": true
+  },
+  {
+    "id": "D-04",
+    "text": "Yapraklardaki bu lekeler normal bir durum mu?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "D-05",
+    "text": "Hastalık şu an hangi evrede?",
+    "expected": "DURUM",
+    "predicted": "NEDEN",
+    "confidence": 0.49,
+    "correct": false
+  },
+  {
+    "id": "D-06",
+    "text": "bitkinin hali ne böyle?",
+    "expected": "DURUM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.53,
+    "correct": false
+  },
+  {
+    "id": "D-07",
+    "text": "cok mu kötü durumdayız?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "D-08",
+    "text": "ölüyo mu bu?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "D-09",
+    "text": "durum ne sence?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.96,
+    "correct": true
+  },
+  {
+    "id": "D-10",
+    "text": "ciddi mi bu abi?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "D-11",
+    "text": "toparlar mı bu?",
+    "expected": "DURUM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.96,
+    "correct": false
+  },
+  {
+    "id": "D-12",
+    "text": "gidici mi bu?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "D-13",
+    "text": "yaşar mı sence?",
+    "expected": "DURUM",
+    "predicted": "İLAÇ",
+    "confidence": 0.54,
+    "correct": false
+  },
+  {
+    "id": "D-14",
+    "text": "umut var mı?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.97,
+    "correct": true
+  },
+  {
+    "id": "D-15",
+    "text": "normal mi sence şu görüntü?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "D-16",
+    "text": "bunda iş var mı daha?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.9,
+    "correct": true
+  },
+  {
+    "id": "D-17",
+    "text": "çöpe mi atalım?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.93,
+    "correct": true
+  },
+  {
+    "id": "D-18",
+    "text": "fişini çekelim mi bunun?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.94,
+    "correct": true
+  },
+  {
+    "id": "D-19",
+    "text": "yolun sonu mu?",
+    "expected": "DURUM",
+    "predicted": "DURUM",
+    "confidence": 0.64,
+    "correct": true
+  },
+  {
+    "id": "D-20",
+    "text": "buna daha emek verilir mi?",
+    "expected": "DURUM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.5,
+    "correct": false
+  },
+  {
+    "id": "I-01",
+    "text": "Bu hastalık için hangi tarım ilacını kullanmalıyım?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.93,
+    "correct": true
+  },
+  {
+    "id": "I-02",
+    "text": "Fungisit uygulaması yapmak gerekir mi?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.58,
+    "correct": true
+  },
+  {
+    "id": "I-03",
+    "text": "Kimyasal mücadele için hangi etken maddeyi önerirsiniz?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.8,
+    "correct": true
+  },
+  {
+    "id": "I-04",
+    "text": "İlaçlama dozajı ve zamanlaması nasıl olmalı?",
+    "expected": "İLAÇ",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.6,
+    "correct": false
+  },
+  {
+    "id": "I-05",
+    "text": "Bu böceklere karşı hangi ilacı sıkayım?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.98,
+    "correct": true
+  },
+  {
+    "id": "I-06",
+    "text": "ne sıkayım buna?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.92,
+    "correct": true
+  },
+  {
+    "id": "I-07",
+    "text": "zehir atacam ne atayım?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.47,
+    "correct": true
+  },
+  {
+    "id": "I-08",
+    "text": "ilaç ismi ver bana.",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "I-09",
+    "text": "hangi ilacı basalım tarlaya?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "I-10",
+    "text": "gülleci bulamacı iyi gelir mi?",
+    "expected": "İLAÇ",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.42,
+    "correct": false
+  },
+  {
+    "id": "I-11",
+    "text": "eczaneden ne alayım?",
+    "expected": "İLAÇ",
+    "predicted": "NEDEN",
+    "confidence": 0.81,
+    "correct": false
+  },
+  {
+    "id": "I-12",
+    "text": "buna ne vuralım?",
+    "expected": "İLAÇ",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.47,
+    "correct": false
+  },
+  {
+    "id": "I-13",
+    "text": "bir şey atmak lazım mı?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.55,
+    "correct": true
+  },
+  {
+    "id": "I-14",
+    "text": "zehir vakti geldi mi?",
+    "expected": "İLAÇ",
+    "predicted": "DURUM",
+    "confidence": 0.47,
+    "correct": false
+  },
+  {
+    "id": "I-15",
+    "text": "sprey yapsam geçer mi?",
+    "expected": "İLAÇ",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.75,
+    "correct": false
+  },
+  {
+    "id": "I-16",
+    "text": "kükürt bassam yakar mıyım?",
+    "expected": "İLAÇ",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.61,
+    "correct": false
+  },
+  {
+    "id": "I-17",
+    "text": "üstüne aspirin eritip döksem olur mu?",
+    "expected": "İLAÇ",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.48,
+    "correct": false
+  },
+  {
+    "id": "I-18",
+    "text": "zehri dayayalım mı köküne?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.96,
+    "correct": true
+  },
+  {
+    "id": "I-19",
+    "text": "komşu falanca ilacı sıkmış ben de sıkayım mı?",
+    "expected": "İLAÇ",
+    "predicted": "İLAÇ",
+    "confidence": 0.99,
+    "correct": true
+  },
+  {
+    "id": "I-20",
+    "text": "ağır bişey mi sıkmak lazım hafif mi?",
+    "expected": "İLAÇ",
+    "predicted": "DURUM",
+    "confidence": 0.89,
+    "correct": false
+  },
+  {
+    "id": "O-01",
+    "text": "Bu hastalığın diğer bitkilere sıçramaması için ne gibi önlemler almalıyım?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.44,
+    "correct": false
+  },
+  {
+    "id": "O-02",
+    "text": "Gelecek yıl aynı sorunu yaşamamak için ne yapabilirim?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.99,
+    "correct": false
+  },
+  {
+    "id": "O-03",
+    "text": "Hastalıktan korunmak adına kültürel önlemler nelerdir?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.42,
+    "correct": false
+  },
+  {
+    "id": "O-04",
+    "text": "Önleyici olarak ilaçlama yapmak mantıklı mı?",
+    "expected": "ÖNLEM",
+    "predicted": "İLAÇ",
+    "confidence": 0.87,
+    "correct": false
+  },
+  {
+    "id": "O-05",
+    "text": "Seraları nasıl havalandırmalıyım ki bu küf oluşmasın?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.68,
+    "correct": false
+  },
+  {
+    "id": "O-06",
+    "text": "seneye nolcak nasıl koruncaz?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.94,
+    "correct": false
+  },
+  {
+    "id": "O-07",
+    "text": "diğerlerine bulaşmasın napak?",
+    "expected": "ÖNLEM",
+    "predicted": "NEDEN",
+    "confidence": 0.4,
+    "correct": false
+  },
+  {
+    "id": "O-08",
+    "text": "baştan ne yapmak lazımdı?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.98,
+    "correct": false
+  },
+  {
+    "id": "O-09",
+    "text": "önlem olarak ne diyosun?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.91,
+    "correct": false
+  },
+  {
+    "id": "O-10",
+    "text": "yayılmasın diye napcaz?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.31,
+    "correct": false
+  },
+  {
+    "id": "O-11",
+    "text": "önüne nasıl geçeriz?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.98,
+    "correct": false
+  },
+  {
+    "id": "O-12",
+    "text": "tekrar etmesin diye?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.51,
+    "correct": false
+  },
+  {
+    "id": "O-13",
+    "text": "baştan engellemek için?",
+    "expected": "ÖNLEM",
+    "predicted": "NEDEN",
+    "confidence": 0.35,
+    "correct": false
+  },
+  {
+    "id": "O-14",
+    "text": "korumak için?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.9,
+    "correct": false
+  },
+  {
+    "id": "O-15",
+    "text": "bulaşmasını durdurmak için?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.84,
+    "correct": false
+  },
+  {
+    "id": "O-16",
+    "text": "seneye tarlayı nadasa mı bırakalım?",
+    "expected": "ÖNLEM",
+    "predicted": "İLAÇ",
+    "confidence": 0.87,
+    "correct": false
+  },
+  {
+    "id": "O-17",
+    "text": "tohumu mu değiştirek seneye?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.97,
+    "correct": false
+  },
+  {
+    "id": "O-18",
+    "text": "yan tarlaya geçmeden sınırı nasıl çizelim?",
+    "expected": "ÖNLEM",
+    "predicted": "ÇÖZÜM",
+    "confidence": 0.81,
+    "correct": false
+  },
+  {
+    "id": "O-19",
+    "text": "suyu kesersem durur mu?",
+    "expected": "ÖNLEM",
+    "predicted": "DURUM",
+    "confidence": 0.8,
+    "correct": false
+  },
+  {
+    "id": "O-20",
+    "text": "hastalık gelmeden napmak lazımdı ki?",
+    "expected": "ÖNLEM",
+    "predicted": "NEDEN",
+    "confidence": 0.92,
+    "correct": false
+  }
+]

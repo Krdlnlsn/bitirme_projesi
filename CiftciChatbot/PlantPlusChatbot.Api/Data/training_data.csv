@@ -1,0 +1,606 @@
+Text,Label
+"neden oldu bu",NEDEN_ANALIZI
+"usta neden oldu bu",NEDEN_ANALIZI
+"niye oldu",NEDEN_ANALIZI
+"niye oldu usta",NEDEN_ANALIZI
+"sebebi ne",NEDEN_ANALIZI
+"sebebi nedir",NEDEN_ANALIZI
+"nereden geldi",NEDEN_ANALIZI
+"yardÄ±m et nereden geldi",NEDEN_ANALIZI
+"nereden Ã§Ä±ktÄ±",NEDEN_ANALIZI
+"sÃ¶yler misin nereden Ã§Ä±ktÄ±",NEDEN_ANALIZI
+"nereden Ã§Ä±ktÄ± lÃ¼tfen",NEDEN_ANALIZI
+"usta nereden Ã§Ä±ktÄ± bekliyorum",NEDEN_ANALIZI
+"kaynaÄŸÄ± ne",NEDEN_ANALIZI
+"usta kaynaÄŸÄ± ne",NEDEN_ANALIZI
+"nasÄ±l oldu bu",NEDEN_ANALIZI
+"hocam nasÄ±l oldu bu",NEDEN_ANALIZI
+"nasÄ±l oldu bu yardÄ±m",NEDEN_ANALIZI
+"merhaba nasÄ±l oldu bu acil",NEDEN_ANALIZI
+"ne sebep oldu",NEDEN_ANALIZI
+"ne sebep oldu ya",NEDEN_ANALIZI
+"ne zaman baÅŸladÄ±",NEDEN_ANALIZI
+"selam ne zaman baÅŸladÄ±",NEDEN_ANALIZI
+"ne zaman baÅŸladÄ± acil",NEDEN_ANALIZI
+"neyin belirtisi",NEDEN_ANALIZI
+"hocam neyin belirtisi",NEDEN_ANALIZI
+"lÃ¼tfen neyin belirtisi acil",NEDEN_ANALIZI
+"neden bu hale geldi",NEDEN_ANALIZI
+"niye bÃ¶yle oldu",NEDEN_ANALIZI
+"bunun sebebi nedir",NEDEN_ANALIZI
+"bunun sebebi nedir usta",NEDEN_ANALIZI
+"nereden kaynaklanÄ±yor",NEDEN_ANALIZI
+"nasÄ±l Ã§Ä±ktÄ± bu",NEDEN_ANALIZI
+"nasÄ±l Ã§Ä±ktÄ± bu bekliyorum",NEDEN_ANALIZI
+"neden sarardÄ± yapraklar",NEDEN_ANALIZI
+"hocam neden sarardÄ± yapraklar",NEDEN_ANALIZI
+"neden dÃ¶kÃ¼ldÃ¼",NEDEN_ANALIZI
+"yardÄ±m et neden dÃ¶kÃ¼ldÃ¼",NEDEN_ANALIZI
+"neden kÃ¼flendi",NEDEN_ANALIZI
+"acil neden kÃ¼flendi",NEDEN_ANALIZI
+"bakabilir misin neden kÃ¼flendi ne dersin",NEDEN_ANALIZI
+"nasÄ±l bulaÅŸtÄ±",NEDEN_ANALIZI
+"nereden bulaÅŸtÄ±",NEDEN_ANALIZI
+"usta nereden bulaÅŸtÄ±",NEDEN_ANALIZI
+"neden bu kadar hÄ±zlÄ± yayÄ±ldÄ±",NEDEN_ANALIZI
+"bakabilir misin neden bu kadar hÄ±zlÄ± yayÄ±ldÄ±",NEDEN_ANALIZI
+"neden bu kadar hÄ±zlÄ± yayÄ±ldÄ± sence?",NEDEN_ANALIZI
+"selam neden bu kadar hÄ±zlÄ± yayÄ±ldÄ± usta",NEDEN_ANALIZI
+"bu lekeler neden oluÅŸtu",NEDEN_ANALIZI
+"hocam bu lekeler neden oluÅŸtu",NEDEN_ANALIZI
+"hocam bu lekeler neden oluÅŸtu acil",NEDEN_ANALIZI
+"neden bÃ¶yle gÃ¶rÃ¼ndÃ¼",NEDEN_ANALIZI
+"ne yÃ¼zden bÃ¶yle oldu",NEDEN_ANALIZI
+"ne yÃ¼zden bÃ¶yle oldu acil",NEDEN_ANALIZI
+"hastalÄ±k nereden geldi",NEDEN_ANALIZI
+"hastalÄ±k nereden geldi yardÄ±m",NEDEN_ANALIZI
+"niye bu kadar Ã§oÄŸaldÄ±",NEDEN_ANALIZI
+"sÃ¶yler misin niye bu kadar Ã§oÄŸaldÄ±",NEDEN_ANALIZI
+"sÃ¶yler misin niye bu kadar Ã§oÄŸaldÄ± ne dersin",NEDEN_ANALIZI
+"bu neden olur",NEDEN_ANALIZI
+"lÃ¼tfen bu neden olur",NEDEN_ANALIZI
+"neden bu bitkide oldu",NEDEN_ANALIZI
+"bakabilir misin neden bu bitkide oldu yardÄ±m",NEDEN_ANALIZI
+"bÃ¶yle bir ÅŸey neden olur ki",NEDEN_ANALIZI
+"usta bÃ¶yle bir ÅŸey neden olur ki",NEDEN_ANALIZI
+"nasÄ±l baÅŸladÄ± bu hastalÄ±k",NEDEN_ANALIZI
+"usta nasÄ±l baÅŸladÄ± bu hastalÄ±k",NEDEN_ANALIZI
+"nasÄ±l baÅŸladÄ± bu hastalÄ±k hocam",NEDEN_ANALIZI
+"kardeÅŸim nasÄ±l baÅŸladÄ± bu hastalÄ±k hocam",NEDEN_ANALIZI
+"nasÄ± baÅŸladÄ± bu hastalÄ±k",NEDEN_ANALIZI
+"bu hastalÄ±k nasÄ±l Ã§Ä±kar",NEDEN_ANALIZI
+"bu hastalÄ±k nasÄ±l Ã§Ä±kar bekliyorum",NEDEN_ANALIZI
+"usta bu hastalÄ±k nasÄ±l Ã§Ä±kar lÃ¼tfen",NEDEN_ANALIZI
+"bunun nedeni neydi",NEDEN_ANALIZI
+"bunun nedeni neydi sence?",NEDEN_ANALIZI
+"ne yol aÃ§tÄ± buna",NEDEN_ANALIZI
+"bakabilir misin ne yol aÃ§tÄ± buna bekliyorum",NEDEN_ANALIZI
+"neden bu kadar kÃ¶tÃ¼ oldu",NEDEN_ANALIZI
+"neden bu kadar kÃ¶tÃ¼ oldu ya",NEDEN_ANALIZI
+"sÃ¶yler misin neden bu kadar kÃ¶tÃ¼ oldu sence?",NEDEN_ANALIZI
+"ne yapmalÄ±yÄ±m",COZUM
+"ne yapmalÄ±yÄ±m yardÄ±m",COZUM
+"ne yapayÄ±m",COZUM
+"usta ne yapayÄ±m",COZUM
+"nasÄ±l kurtarÄ±rÄ±m",COZUM
+"hocam nasÄ±l kurtarÄ±rÄ±m",COZUM
+"sÃ¶yler misin nasÄ±l kurtarÄ±rÄ±m yardÄ±m",COZUM
+"nasÄ± kurtarÄ±rÄ±m",COZUM
+"Ã§aresi nedir",COZUM
+"kardeÅŸim Ã§aresi nedir",COZUM
+"Ã§aresi nedir bekliyorum",COZUM
+"yardÄ±m et",COZUM
+"yardÄ±m et usta",COZUM
+"usta yardÄ±m et yardÄ±m",COZUM
+"ne yapabilirim",COZUM
+"acil ne yapabilirim",COZUM
+"nasÄ±l dÃ¼zeltebilirim",COZUM
+"usta nasÄ±l dÃ¼zeltebilirim",COZUM
+"nasÄ±l dÃ¼zeltebilirim lÃ¼tfen",COZUM
+"nasÄ±l kurtarÄ±lÄ±r",COZUM
+"nasÄ±l tedavi edilir",COZUM
+"kardeÅŸim nasÄ±l tedavi edilir",COZUM
+"ne yapÄ±lÄ±r bu durumda",COZUM
+"bakabilir misin ne yapÄ±lÄ±r bu durumda",COZUM
+"merhaba ne yapÄ±lÄ±r bu durumda acil",COZUM
+"nasÄ±l geÃ§er bu",COZUM
+"lÃ¼tfen nasÄ±l geÃ§er bu",COZUM
+"hocam nasÄ±l geÃ§er bu usta",COZUM
+"nasÄ± geÃ§er bu",COZUM
+"nasÄ±l dÃ¼zelir",COZUM
+"nasÄ±l dÃ¼zelir yardÄ±m",COZUM
+"hocam nasÄ±l dÃ¼zelir ne dersin",COZUM
+"Ã§Ã¶zÃ¼m nedir",COZUM
+"Ã§Ã¶zÃ¼m nedir hocam",COZUM
+"tedavi var mÄ±",COZUM
+"selam tedavi var mÄ±",COZUM
+"tedavi var mÄ± sence?",COZUM
+"Ã¶nlem ne almalÄ±yÄ±m",COZUM
+"hocam Ã¶nlem ne almalÄ±yÄ±m",COZUM
+"Ã¶nlem ne almalÄ±yÄ±m usta",COZUM
+"toparlar mÄ± bu bitki",COZUM
+"toparlar mÄ± bu bitki ya",COZUM
+"kurtarabilirim bunu",COZUM
+"hocam kurtarabilirim bunu",COZUM
+"selam kurtarabilirim bunu bekliyorum",COZUM
+"dÃ¼zeltebilir miyim",COZUM
+"dÃ¼zeltebilir miyim hocam",COZUM
+"iyileÅŸir mi",COZUM
+"usta iyileÅŸir mi",COZUM
+"iyileÅŸir mi acil",COZUM
+"ne yapmam lazÄ±m",COZUM
+"lÃ¼tfen ne yapmam lazÄ±m",COZUM
+"ne yapmam lazÄ±m hocam",COZUM
+"Ã§are var mÄ±",COZUM
+"yardÄ±m et Ã§are var mÄ± usta",COZUM
+"nasÄ±l iyileÅŸtiririm",COZUM
+"nasÄ±l iyileÅŸtiririm bekliyorum",COZUM
+"ne yapacaÄŸÄ±m",COZUM
+"ne yapacaÄŸÄ±m yardÄ±m",COZUM
+"nasÄ±l kurtaracaÄŸÄ±m",COZUM
+"acil nasÄ±l kurtaracaÄŸÄ±m",COZUM
+"yardÄ±m et nasÄ±l kurtaracaÄŸÄ±m yardÄ±m",COZUM
+"bitkiyi nasÄ±l kurtarÄ±rÄ±m",COZUM
+"hastalÄ±ktan nasÄ±l kurtulur",COZUM
+"kardeÅŸim hastalÄ±ktan nasÄ±l kurtulur ne dersin",COZUM
+"bitkim Ã¶lÃ¼yor ne yapayÄ±m",COZUM
+"kardeÅŸim bitkim Ã¶lÃ¼yor ne yapayÄ±m",COZUM
+"acil ne yapmalÄ±yÄ±m",COZUM
+"acil ne yapmalÄ±yÄ±m bekliyorum",COZUM
+"hemen ne yapmalÄ±yÄ±m",COZUM
+"sÃ¶yler misin hemen ne yapmalÄ±yÄ±m",COZUM
+"hemen ne yapmalÄ±yÄ±m ya",COZUM
+"yardÄ±m et hemen ne yapmalÄ±yÄ±m ne dersin",COZUM
+"Ã§abuk ne yapayÄ±m",COZUM
+"Ã§abuk ne yapayÄ±m ya",COZUM
+"yardÄ±m et Ã§abuk ne yapayÄ±m acil",COZUM
+"bir an Ã¶nce ne yapmalÄ±",COZUM
+"nasÄ±l Ã¶nlem alÄ±rÄ±m",COZUM
+"hocam nasÄ±l Ã¶nlem alÄ±rÄ±m",COZUM
+"sÃ¶yler misin nasÄ±l Ã¶nlem alÄ±rÄ±m yardÄ±m",COZUM
+"Ã§Ã¶zÃ¼m Ã¶nerisi nedir",COZUM
+"usta Ã§Ã¶zÃ¼m Ã¶nerisi nedir",COZUM
+"Ã§Ã¶zÃ¼m Ã¶nerisi nedir ne dersin",COZUM
+"bitkiyi nasÄ±l kurtarabilirim",COZUM
+"bitkiyi nasÄ±l kurtarabilirim lÃ¼tfen",COZUM
+"bu durumdan nasÄ±l Ã§Ä±kabilirim",COZUM
+"acil bu durumdan nasÄ±l Ã§Ä±kabilirim",COZUM
+"bu durumdan nasÄ±l Ã§Ä±kabilirim sence?",COZUM
+"merhaba bu durumdan nasÄ±l Ã§Ä±kabilirim hocam",COZUM
+"bu durumdan nasÄ± Ã§Ä±kabilirim",COZUM
+"bu normal mi",DURUM_DEGERLENDIRME
+"sÃ¶yler misin bu normal mi",DURUM_DEGERLENDIRME
+"bu normal mi yardÄ±m",DURUM_DEGERLENDIRME
+"sorun var mÄ±",DURUM_DEGERLENDIRME
+"bakabilir misin sorun var mÄ±",DURUM_DEGERLENDIRME
+"sorun var mÄ± acil",DURUM_DEGERLENDIRME
+"bakabilir misin sorun var mÄ± yardÄ±m",DURUM_DEGERLENDIRME
+"ciddi mi bu",DURUM_DEGERLENDIRME
+"ciddi mi bu acil",DURUM_DEGERLENDIRME
+"ciddi m bu",DURUM_DEGERLENDIRME
+"tehlikeli mi",DURUM_DEGERLENDIRME
+"tehlikeli mi bekliyorum",DURUM_DEGERLENDIRME
+"hocam tehlikeli mi yardÄ±m",DURUM_DEGERLENDIRME
+"Ã¶lÃ¼yor mu bu bitki",DURUM_DEGERLENDIRME
+"merhaba Ã¶lÃ¼yor mu bu bitki",DURUM_DEGERLENDIRME
+"usta Ã¶lÃ¼yor mu bu bitki yardÄ±m",DURUM_DEGERLENDIRME
+"mahvoldu mu",DURUM_DEGERLENDIRME
+"hocam mahvoldu mu",DURUM_DEGERLENDIRME
+"mahvoldu mu ya",DURUM_DEGERLENDIRME
+"bitki kÃ¶tÃ¼ mÃ¼",DURUM_DEGERLENDIRME
+"bitki kÃ¶tÃ¼ mÃ¼ acil",DURUM_DEGERLENDIRME
+"durum nedir",DURUM_DEGERLENDIRME
+"durum nedir bekliyorum",DURUM_DEGERLENDIRME
+"selam durum nedir bekliyorum",DURUM_DEGERLENDIRME
+"ne kadar kÃ¶tÃ¼",DURUM_DEGERLENDIRME
+"yardÄ±m et ne kadar kÃ¶tÃ¼",DURUM_DEGERLENDIRME
+"normal mi bu gÃ¶rÃ¼nÃ¼m",DURUM_DEGERLENDIRME
+"sÃ¶yler misin normal mi bu gÃ¶rÃ¼nÃ¼m",DURUM_DEGERLENDIRME
+"normal mi bu gÃ¶rÃ¼nÃ¼m ne dersin",DURUM_DEGERLENDIRME
+"kÃ¶tÃ¼ mÃ¼ bu",DURUM_DEGERLENDIRME
+"sÃ¶yler misin kÃ¶tÃ¼ mÃ¼ bu",DURUM_DEGERLENDIRME
+"kardeÅŸim kÃ¶tÃ¼ mÃ¼ bu yardÄ±m",DURUM_DEGERLENDIRME
+"sÄ±kÄ±ntÄ± var mÄ±",DURUM_DEGERLENDIRME
+"selam sÄ±kÄ±ntÄ± var mÄ±",DURUM_DEGERLENDIRME
+"sÄ±kÄ±ntÄ± var mÄ± acil",DURUM_DEGERLENDIRME
+"neler oluyor bitkiye",DURUM_DEGERLENDIRME
+"neler oluyor bitkiye usta",DURUM_DEGERLENDIRME
+"kurtulur mu bu bitki",DURUM_DEGERLENDIRME
+"ne durumda bitki",DURUM_DEGERLENDIRME
+"ne durumda bitki hocam",DURUM_DEGERLENDIRME
+"nasÄ±l gÃ¶rÃ¼nÃ¼yor sana gÃ¶re",DURUM_DEGERLENDIRME
+"nasÄ±l gÃ¶rÃ¼nÃ¼yor sana gÃ¶re sence?",DURUM_DEGERLENDIRME
+"nasÄ± gÃ¶rÃ¼nÃ¼yor sana gÃ¶re",DURUM_DEGERLENDIRME
+"iyi mi bu durum",DURUM_DEGERLENDIRME
+"merhaba iyi mi bu durum",DURUM_DEGERLENDIRME
+"acaba bir ÅŸey var mÄ±",DURUM_DEGERLENDIRME
+"usta acaba bir ÅŸey var mÄ±",DURUM_DEGERLENDIRME
+"merhaba acaba bir ÅŸey var mÄ± sence?",DURUM_DEGERLENDIRME
+"sanki sorun var gibi",DURUM_DEGERLENDIRME
+"sanki sorun var gibi hocam",DURUM_DEGERLENDIRME
+"usta sanki sorun var gibi usta",DURUM_DEGERLENDIRME
+"galiba bir ÅŸeyler var",DURUM_DEGERLENDIRME
+"bakabilir misin galiba bir ÅŸeyler var",DURUM_DEGERLENDIRME
+"analiz et ÅŸunu",DURUM_DEGERLENDIRME
+"analiz et ÅŸunu usta",DURUM_DEGERLENDIRME
+"usta analiz et ÅŸunu ya",DURUM_DEGERLENDIRME
+"hastalÄ±k var mÄ±",DURUM_DEGERLENDIRME
+"hastalÄ±k var mÄ± ne dersin",DURUM_DEGERLENDIRME
+"bu ciddi bir ÅŸey mi",DURUM_DEGERLENDIRME
+"tehlike var mÄ±",DURUM_DEGERLENDIRME
+"bitkide sorun var mÄ±",DURUM_DEGERLENDIRME
+"bitkide sorun var mÄ± lÃ¼tfen",DURUM_DEGERLENDIRME
+"normalden farklÄ± mÄ±",DURUM_DEGERLENDIRME
+"hocam normalden farklÄ± mÄ±",DURUM_DEGERLENDIRME
+"Ã¶lÃ¼r mÃ¼ bu bitki",DURUM_DEGERLENDIRME
+"sÃ¶yler misin Ã¶lÃ¼r mÃ¼ bu bitki",DURUM_DEGERLENDIRME
+"gidiyor mu bu bitki",DURUM_DEGERLENDIRME
+"hocam gidiyor mu bu bitki",DURUM_DEGERLENDIRME
+"selam gidiyor mu bu bitki acil",DURUM_DEGERLENDIRME
+"bu ne kadar ilerliyor",DURUM_DEGERLENDIRME
+"durum deÄŸerlendirmesi yap",DURUM_DEGERLENDIRME
+"lÃ¼tfen durum deÄŸerlendirmesi yap",DURUM_DEGERLENDIRME
+"bu hastalÄ±k ne kadar tehlikeli",DURUM_DEGERLENDIRME
+"sÃ¶yler misin bu hastalÄ±k ne kadar tehlikeli",DURUM_DEGERLENDIRME
+"bu hastalÄ±k ne kadar tehlikeli hocam",DURUM_DEGERLENDIRME
+"bitkinin durumu nedir",DURUM_DEGERLENDIRME
+"bitkinin durumu nedir ne dersin",DURUM_DEGERLENDIRME
+"tarlanÄ±n durumu nasÄ±l",DURUM_DEGERLENDIRME
+"sÃ¶yler misin tarlanÄ±n durumu nasÄ±l",DURUM_DEGERLENDIRME
+"selam tarlanÄ±n durumu nasÄ±l ya",DURUM_DEGERLENDIRME
+"kÃ¶tÃ¼ye mi gidiyor",DURUM_DEGERLENDIRME
+"hangi ilaÃ§ kullanayÄ±m",MUDAHALE_ILAC
+"lÃ¼tfen hangi ilaÃ§ kullanayÄ±m",MUDAHALE_ILAC
+"sÃ¶yler misin hangi ilaÃ§ kullanayÄ±m acil",MUDAHALE_ILAC
+"ne sÄ±kayÄ±m",MUDAHALE_ILAC
+"kardeÅŸim ne sÄ±kayÄ±m acil",MUDAHALE_ILAC
+"ilaÃ§ gerekli mi",MUDAHALE_ILAC
+"kardeÅŸim ilaÃ§ gerekli mi",MUDAHALE_ILAC
+"ne atmalÄ±yÄ±m",MUDAHALE_ILAC
+"ilaÃ§ Ã¶nerisi ver",MUDAHALE_ILAC
+"hangi zehir kullanmalÄ±yÄ±m",MUDAHALE_ILAC
+"hangi zehir kullanmalÄ±yÄ±m lÃ¼tfen",MUDAHALE_ILAC
+"ne ilaÃ§ kullanayÄ±m",MUDAHALE_ILAC
+"ilaÃ§lamalÄ± mÄ±yÄ±m",MUDAHALE_ILAC
+"selam ilaÃ§lamalÄ± mÄ±yÄ±m",MUDAHALE_ILAC
+"ilaÃ§lamalÄ± mÄ±yÄ±m ya",MUDAHALE_ILAC
+"hocam ilaÃ§lamalÄ± mÄ±yÄ±m lÃ¼tfen",MUDAHALE_ILAC
+"ilaÃ§ lazÄ±m mÄ±",MUDAHALE_ILAC
+"fungisit lazÄ±m mÄ±",MUDAHALE_ILAC
+"acil fungisit lazÄ±m mÄ±",MUDAHALE_ILAC
+"pestisit Ã¶ner",MUDAHALE_ILAC
+"pestisit Ã¶ner usta",MUDAHALE_ILAC
+"gÃ¼bre atayÄ±m mÄ±",MUDAHALE_ILAC
+"yardÄ±m et gÃ¼bre atayÄ±m mÄ±",MUDAHALE_ILAC
+"bakabilir misin gÃ¼bre atayÄ±m mÄ± acil",MUDAHALE_ILAC
+"kimyasal ilaÃ§ gerekir mi",MUDAHALE_ILAC
+"lÃ¼tfen kimyasal ilaÃ§ gerekir mi lÃ¼tfen",MUDAHALE_ILAC
+"sprey yapalÄ±m mÄ±",MUDAHALE_ILAC
+"acil sprey yapalÄ±m mÄ±",MUDAHALE_ILAC
+"sprey yapalÄ±m mÄ± acil",MUDAHALE_ILAC
+"akarisit kullanayÄ±m mÄ±",MUDAHALE_ILAC
+"lÃ¼tfen akarisit kullanayÄ±m mÄ±",MUDAHALE_ILAC
+"akarisit kullanayÄ±m mÄ± usta",MUDAHALE_ILAC
+"bakterisit gerekiyor mu",MUDAHALE_ILAC
+"bakterisit gerekiyor mu yardÄ±m",MUDAHALE_ILAC
+"ilaÃ§ adÄ± sÃ¶yle",MUDAHALE_ILAC
+"bakabilir misin ilaÃ§ adÄ± sÃ¶yle",MUDAHALE_ILAC
+"ilaÃ§ adÄ± sÃ¶yle hocam",MUDAHALE_ILAC
+"hangi ilacÄ± kullanayÄ±m",MUDAHALE_ILAC
+"ne tÃ¼r ilaÃ§ atmalÄ±yÄ±m",MUDAHALE_ILAC
+"bakabilir misin ne tÃ¼r ilaÃ§ atmalÄ±yÄ±m",MUDAHALE_ILAC
+"ne tÃ¼r ilaÃ§ atmalÄ±yÄ±m bekliyorum",MUDAHALE_ILAC
+"ziraat ilacÄ± Ã¶ner",MUDAHALE_ILAC
+"hangi tarÄ±m ilacÄ±",MUDAHALE_ILAC
+"acil hangi tarÄ±m ilacÄ±",MUDAHALE_ILAC
+"hangi tarÄ±m ilacÄ± sence?",MUDAHALE_ILAC
+"acil hangi tarÄ±m ilacÄ± lÃ¼tfen",MUDAHALE_ILAC
+"ilaÃ§ tavsiyesi ver",MUDAHALE_ILAC
+"ilaÃ§ tavsiyesi ver usta",MUDAHALE_ILAC
+"ne zaman ilaÃ§lamalÄ±yÄ±m",MUDAHALE_ILAC
+"selam ne zaman ilaÃ§lamalÄ±yÄ±m acil",MUDAHALE_ILAC
+"kaÃ§ kez ilaÃ§ yapayÄ±m",MUDAHALE_ILAC
+"merhaba kaÃ§ kez ilaÃ§ yapayÄ±m",MUDAHALE_ILAC
+"ilaÃ§lama yapayÄ±m mÄ±",MUDAHALE_ILAC
+"acil ilaÃ§lama yapayÄ±m mÄ±",MUDAHALE_ILAC
+"ilaÃ§lama yapayÄ±m mÄ± usta",MUDAHALE_ILAC
+"sÃ¶yler misin ilaÃ§lama yapayÄ±m mÄ± bekliyorum",MUDAHALE_ILAC
+"kimyasal atayÄ±m mÄ±",MUDAHALE_ILAC
+"zehir atayÄ±m mÄ±",MUDAHALE_ILAC
+"kÃ¼kÃ¼rt sÄ±kayÄ±m mÄ±",MUDAHALE_ILAC
+"kÃ¼kÃ¼rt sÄ±kayÄ±m mÄ± bekliyorum",MUDAHALE_ILAC
+"bakÄ±r ilaÃ§ lazÄ±m mÄ±",MUDAHALE_ILAC
+"bakÄ±r ilaÃ§ lazÄ±m mÄ± usta",MUDAHALE_ILAC
+"bakabilir misin bakÄ±r ilaÃ§ lazÄ±m mÄ± ya",MUDAHALE_ILAC
+"mantar ilacÄ± gerekiyor mu",MUDAHALE_ILAC
+"mantar ilacÄ± gerekiyor mu sence?",MUDAHALE_ILAC
+"acil mantar ilacÄ± gerekiyor mu acil",MUDAHALE_ILAC
+"ilaÃ§ almam gerekiyor mu",MUDAHALE_ILAC
+"ilaÃ§ almam gerekiyor mu usta",MUDAHALE_ILAC
+"hangi kimyasalÄ± kullanayÄ±m",MUDAHALE_ILAC
+"merhaba hangi kimyasalÄ± kullanayÄ±m",MUDAHALE_ILAC
+"ilaÃ§lama yapmalÄ± mÄ±yÄ±m",MUDAHALE_ILAC
+"ilaÃ§lama yapmalÄ± mÄ±yÄ±m acil",MUDAHALE_ILAC
+"lÃ¼tfen ilaÃ§lama yapmalÄ± mÄ±yÄ±m ya",MUDAHALE_ILAC
+"tarÄ±m ilacÄ± tavsiyesi",MUDAHALE_ILAC
+"tarÄ±m ilacÄ± tavsiyesi hocam",MUDAHALE_ILAC
+"hangi ilacÄ± sÄ±ksam geÃ§er",MUDAHALE_ILAC
+"hangi ilacÄ± sÄ±ksam geÃ§er sence?",MUDAHALE_ILAC
+"ilaÃ§ programÄ± lazÄ±m",MUDAHALE_ILAC
+"ilaÃ§ programÄ± lazÄ±m ya",MUDAHALE_ILAC
+"ne tÃ¼r bir kimyasal kullanmalÄ±",MUDAHALE_ILAC
+"usta ne tÃ¼r bir kimyasal kullanmalÄ±",MUDAHALE_ILAC
+"yardÄ±m et ne tÃ¼r bir kimyasal kullanmalÄ± usta",MUDAHALE_ILAC
+"bu hastalÄ±ÄŸa hangi ilaÃ§ iyi gelir",MUDAHALE_ILAC
+"bu hastalÄ±ÄŸa hangi ilaÃ§ iyi gelir ne dersin",MUDAHALE_ILAC
+"ilaÃ§lama takvimi var mÄ±",MUDAHALE_ILAC
+"selam ilaÃ§lama takvimi var mÄ±",MUDAHALE_ILAC
+"nasÄ±l dÃ¼zelir bu bitki",COZUM
+"kurtarmak iÃ§in ne yapmalÄ±",COZUM
+"yardÄ±m et kurtarmak iÃ§in ne yapmalÄ±",COZUM
+"iyileÅŸmesi iÃ§in bir yol var mÄ±",COZUM
+"acil mÃ¼dahale ne olmalÄ±",COZUM
+"usta acil mÃ¼dahale ne olmalÄ± yardÄ±m",COZUM
+"bitki elden gidiyor yardÄ±m",COZUM
+"lÃ¼tfen bitki elden gidiyor yardÄ±m",COZUM
+"neden kurudu bu yapraklar",NEDEN_ANALIZI
+"bu lekenin kaynaÄŸÄ± ne olabilir",NEDEN_ANALIZI
+"hastalÄ±k nasÄ±l bulaÅŸmÄ±ÅŸ olabilir",NEDEN_ANALIZI
+"hastalÄ±k nasÄ±l bulaÅŸmÄ±ÅŸ olabilir usta",NEDEN_ANALIZI
+"hastalÄ±k nasÄ± bulaÅŸmÄ±ÅŸ olabilir",NEDEN_ANALIZI
+"hava durumundan mÄ± oldu acaba",NEDEN_ANALIZI
+"hava durumundan mÄ± oldu acaba ya",NEDEN_ANALIZI
+"lÃ¼tfen hava durumundan mÄ± oldu acaba sence?",NEDEN_ANALIZI
+"toprakla mÄ± alakalÄ± bu sorun",NEDEN_ANALIZI
+"kardeÅŸim toprakla mÄ± alakalÄ± bu sorun",NEDEN_ANALIZI
+"toprakla mÄ± alakalÄ± bu sorun bekliyorum",NEDEN_ANALIZI
+"bitkinin hali ne bÃ¶yle",DURUM_DEGERLENDIRME
+"sence durum Ã§ok mu vahim",DURUM_DEGERLENDIRME
+"hocam sence durum Ã§ok mu vahim",DURUM_DEGERLENDIRME
+"sence durum Ã§ok mu vahim acil",DURUM_DEGERLENDIRME
+"kardeÅŸim sence durum Ã§ok mu vahim hocam",DURUM_DEGERLENDIRME
+"tarlanÄ±n genel saÄŸlÄ±ÄŸÄ± nasÄ±l",DURUM_DEGERLENDIRME
+"tarlanÄ±n genel saÄŸlÄ±ÄŸÄ± nasÄ±l bekliyorum",DURUM_DEGERLENDIRME
+"bu belirtiler normal mi deÄŸil mi",DURUM_DEGERLENDIRME
+"bu belirtiler normal mi deÄŸil mi usta",DURUM_DEGERLENDIRME
+"usta bu belirtiler normal mi deÄŸil mi yardÄ±m",DURUM_DEGERLENDIRME
+"bitkiyi kaybediyor muyuz",DURUM_DEGERLENDIRME
+"hocam bitkiyi kaybediyor muyuz",DURUM_DEGERLENDIRME
+"bu hastalÄ±ÄŸÄ±n diÄŸer bitkilere sÄ±Ã§ramamasÄ± iÃ§in ne gibi Ã¶nlemler almalÄ±yÄ±m",ONLEM
+"yardÄ±m et bu hastalÄ±ÄŸÄ±n diÄŸer bitkilere sÄ±Ã§ramamasÄ± iÃ§in ne gibi Ã¶nlemler almalÄ±yÄ±m",ONLEM
+"gelecek yÄ±l aynÄ± sorunu yaÅŸamamak iÃ§in ne yapabilirim",ONLEM
+"hocam gelecek yÄ±l aynÄ± sorunu yaÅŸamamak iÃ§in ne yapabilirim",ONLEM
+"hastalÄ±ktan korunmak adÄ±na kÃ¼ltÃ¼rel Ã¶nlemler nelerdir",ONLEM
+"hastalÄ±ktan korunmak adÄ±na kÃ¼ltÃ¼rel Ã¶nlemler nelerdir sence?",ONLEM
+"Ã¶nleyici olarak ilaÃ§lama yapmak mantÄ±klÄ± mÄ±",ONLEM
+"Ã¶nleyici olrak ilaÃ§lama yapmak mantÄ±klÄ± mÄ±",ONLEM
+"seralarÄ± nasÄ±l havalandÄ±rmalÄ±yÄ±m ki bu kÃ¼f oluÅŸmasÄ±n",ONLEM
+"selam seralarÄ± nasÄ±l havalandÄ±rmalÄ±yÄ±m ki bu kÃ¼f oluÅŸmasÄ±n lÃ¼tfen",ONLEM
+"seneye nolcak nasÄ±l koruncaz",ONLEM
+"selam seneye nolcak nasÄ±l koruncaz",ONLEM
+"seneye nolcak nasÄ±l koruncaz lÃ¼tfen",ONLEM
+"diÄŸerlerine bulaÅŸmasÄ±n napak",ONLEM
+"acil diÄŸerlerine bulaÅŸmasÄ±n napak",ONLEM
+"bakabilir misin diÄŸerlerine bulaÅŸmasÄ±n napak acil",ONLEM
+"baÅŸtan ne yapmak lazÄ±mdÄ±",ONLEM
+"usta baÅŸtan ne yapmak lazÄ±mdÄ±",ONLEM
+"baÅŸtan ne yapmak lazÄ±mdÄ± yardÄ±m",ONLEM
+"Ã¶nlem olarak ne diyosun",ONLEM
+"Ã¶nlem olarak ne diyosun lÃ¼tfen",ONLEM
+"merhaba Ã¶nlem olarak ne diyosun lÃ¼tfen",ONLEM
+"yayÄ±lmasÄ±n diye napcaz",ONLEM
+"yardÄ±m et yayÄ±lmasÄ±n diye napcaz",ONLEM
+"yayÄ±lmasÄ±n diye napcaz usta",ONLEM
+"Ã¶nÃ¼ne nasÄ±l geÃ§eriz",ONLEM
+"Ã¶nÃ¼ne nasÄ±l geÃ§eriz sence?",ONLEM
+"tekrar etmesin diye",ONLEM
+"baÅŸtan engellemek iÃ§in",ONLEM
+"kardeÅŸim baÅŸtan engellemek iÃ§in",ONLEM
+"korumak iÃ§in",ONLEM
+"bakabilir misin korumak iÃ§in",ONLEM
+"korumak iÃ§in hocam",ONLEM
+"bulaÅŸmasÄ±nÄ± durdurmak iÃ§in",ONLEM
+"acil bulaÅŸmasÄ±nÄ± durdurmak iÃ§in",ONLEM
+"bulaÅŸmasÄ±nÄ± durdurmak iÃ§in yardÄ±m",ONLEM
+"seneye tarlayÄ± nadasa mÄ± bÄ±rakalÄ±m",ONLEM
+"tohumu mu deÄŸiÅŸtirek seneye",ONLEM
+"sÃ¶yler misin tohumu mu deÄŸiÅŸtirek seneye",ONLEM
+"tohumu mu deÄŸiÅŸtirek seneye ya",ONLEM
+"yan tarlaya geÃ§meden sÄ±nÄ±rÄ± nasÄ±l Ã§izelim",ONLEM
+"acil yan tarlaya geÃ§meden sÄ±nÄ±rÄ± nasÄ±l Ã§izelim",ONLEM
+"suyu kesersem durur mu",ONLEM
+"yardÄ±m et suyu kesersem durur mu",ONLEM
+"hastalÄ±k gelmeden napmak lazÄ±mdÄ± ki",ONLEM
+"sÃ¶yler misin hastalÄ±k gelmeden napmak lazÄ±mdÄ± ki",ONLEM
+"hastalÄ±k gelmeden napmak lazÄ±mdÄ± ki ya",ONLEM
+"kardeÅŸim hastalÄ±k gelmeden napmak lazÄ±mdÄ± ki bekliyorum",ONLEM
+"nasÄ±l korurum",ONLEM
+"nasÄ± korurum",ONLEM
+"koruyucu Ã¶nlem",ONLEM
+"selam koruyucu Ã¶nlem",ONLEM
+"bulaÅŸmamasÄ± iÃ§in",ONLEM
+"bakabilir misin bulaÅŸmamasÄ± iÃ§in",ONLEM
+"bulaÅŸmamasÄ± iÃ§in hocam",ONLEM
+"usta bulaÅŸmamasÄ± iÃ§in sence?",ONLEM
+"etrafÄ±na ne yapalÄ±m sÄ±Ã§ramasÄ±n",ONLEM
+"etrafÄ±na ne yapalÄ±m sÄ±Ã§ramasÄ±n lÃ¼tfen",ONLEM
+"ileride olmamasÄ± iÃ§in",ONLEM
+"ileride olmamasÄ± iÃ§in acil",ONLEM
+"merhaba ileride olmamasÄ± iÃ§in acil",ONLEM
+"bir daha baÅŸÄ±mÄ±za gelmesin diye",ONLEM
+"kardeÅŸim bir daha baÅŸÄ±mÄ±za gelmesin diye",ONLEM
+"yardÄ±m et bir daha baÅŸÄ±mÄ±za gelmesin diye ne dersin",ONLEM
+"korunma yollarÄ±",ONLEM
+"sÃ¶yler misin korunma yollarÄ±",ONLEM
+"korunma yollarÄ± ne dersin",ONLEM
+"hastalÄ±k gelmeden Ã¶nce",ONLEM
+"bakabilir misin hastalÄ±k gelmeden Ã¶nce",ONLEM
+"usta hastalÄ±k gelmeden Ã¶nce yardÄ±m",ONLEM
+"engellemenin yolu",ONLEM
+"engellemenin yolu sence?",ONLEM
+"nasÄ±l engellerim",ONLEM
+"bunu Ã¶nlemek iÃ§in",ONLEM
+"usta bunu Ã¶nlemek iÃ§in",ONLEM
+"bunu Ã¶nlemek iÃ§in acil",ONLEM
+"tedbir olarak ne yapmalÄ±",ONLEM
+"sÃ¶yler misin tedbir olarak ne yapmalÄ± sence?",ONLEM
+"kÃ¼ltÃ¼rel Ã¶nlem",ONLEM
+"selam kÃ¼ltÃ¼rel Ã¶nlem",ONLEM
+"hastalÄ±ÄŸÄ±n yayÄ±lmasÄ±nÄ± Ã¶nlemek",ONLEM
+"selam hastalÄ±ÄŸÄ±n yayÄ±lmasÄ±nÄ± Ã¶nlemek",ONLEM
+"etraftakilere geÃ§memesi iÃ§in",ONLEM
+"yardÄ±m et etraftakilere geÃ§memesi iÃ§in",ONLEM
+"etraftakilre geÃ§memesi iÃ§in",ONLEM
+"gelecek sene iÃ§in Ã¶nlem",ONLEM
+"sÃ¶yler misin gelecek sene iÃ§in Ã¶nlem",ONLEM
+"gelecek sene iÃ§in Ã¶nlem usta",ONLEM
+"kardeÅŸim gelecek sene iÃ§in Ã¶nlem ne dersin",ONLEM
+"bulaÅŸmayÄ± durdurmak",ONLEM
+"kardeÅŸim bulaÅŸmayÄ± durdurmak",ONLEM
+"bulaÅŸmayÄ± durdurmak acil",ONLEM
+"lÃ¼tfen bulaÅŸmayÄ± durdurmak ya",ONLEM
+"Ã¶nlem tavsiyesi",ONLEM
+"koruyucu ilaÃ§lama ÅŸart mÄ±",ONLEM
+"koruyucu ilaÃ§lama ÅŸart mÄ± bekliyorum",ONLEM
+"baÅŸka bitkiye geÃ§mesin diye",ONLEM
+"baÅŸka bitkiye geÃ§mesin diye lÃ¼tfen",ONLEM
+"kurtarmak iÃ§in ne yapÄ±cam",COZUM
+"kurtarmak iÃ§in ne yapÄ±cam sence?",COZUM
+"yardÄ±m et kurtarmak iÃ§in ne yapÄ±cam ya",COZUM
+"lekelere ne yapÄ±cam",COZUM
+"lekelere ne yapÄ±cam lÃ¼tfen",COZUM
+"fiÅŸini Ã§ekelim mi bunun",DURUM_DEGERLENDIRME
+"selam fiÅŸini Ã§ekelim mi bunun",DURUM_DEGERLENDIRME
+"fiÅŸini Ã§ekelim mi bunun usta",DURUM_DEGERLENDIRME
+"Ã¼stÃ¼ne aspirin eritip dÃ¶ksem",MUDAHALE_ILAC
+"selam Ã¼stÃ¼ne aspirin eritip dÃ¶ksem",MUDAHALE_ILAC
+"Ã¼stÃ¼ne aspirin eritip dÃ¶ksem geÃ§er mi",MUDAHALE_ILAC
+"Ã¼stÃ¼ne aspirin eritip dÃ¶ksem geÃ§er mi acil",MUDAHALE_ILAC
+"sÃ¶yler misin Ã¼stÃ¼ne aspirin eritip dÃ¶ksem geÃ§er mi lÃ¼tfen",MUDAHALE_ILAC
+"suyuna Ã§amaÅŸÄ±r suyu katsam",MUDAHALE_ILAC
+"bu saatten sonra adam olmaz",DURUM_DEGERLENDIRME
+"adam olur mu",DURUM_DEGERLENDIRME
+"adam olur mu ne dersin",DURUM_DEGERLENDIRME
+"usta adam olur mu acil",DURUM_DEGERLENDIRME
+"gidiÅŸat nasÄ±l",DURUM_DEGERLENDIRME
+"gidiÅŸat nasÄ±l yardÄ±m",DURUM_DEGERLENDIRME
+"gidiÅŸat nasÄ±",DURUM_DEGERLENDIRME
+"nasÄ±l toparlar",COZUM
+"merhaba nasÄ±l toparlar",COZUM
+"nasÄ± toparlarÄ±z",COZUM
+"acil nasÄ± toparlarÄ±z",COZUM
+"hastalÄ±ÄŸÄ±n sebebi ne olabilir ki",NEDEN_ANALIZI
+"hocam hastalÄ±ÄŸÄ±n sebebi ne olabilir ki",NEDEN_ANALIZI
+"neden kaynaklÄ± bu",NEDEN_ANALIZI
+"neden bÃ¶yle sarÄ± sarÄ±",NEDEN_ANALIZI
+"hocam neden bÃ¶yle sarÄ± sarÄ±",NEDEN_ANALIZI
+"ne tÃ¼r zehir atmam lazÄ±m",MUDAHALE_ILAC
+"merhaba ne tÃ¼r zehir atmam lazÄ±m",MUDAHALE_ILAC
+"yardÄ±m et ne tÃ¼r zehir atmam lazÄ±m hocam",MUDAHALE_ILAC
+"ilacÄ± nedir bunun",MUDAHALE_ILAC
+"ilacÄ± nedir bunun acil",MUDAHALE_ILAC
+"usta ilacÄ± nedir bunun acil",MUDAHALE_ILAC
+"ilacÄ± var mÄ±",MUDAHALE_ILAC
+"usta ilacÄ± var mÄ±",MUDAHALE_ILAC
+"bakabilir misin ilacÄ± var mÄ± sence?",MUDAHALE_ILAC
+"Ã§are olarak ne kullanak",COZUM
+"Ã§are olarak ne kullanak yardÄ±m",COZUM
+"Ã§aresine nasÄ±l bakÄ±lÄ±r",COZUM
+"selam Ã§aresine nasÄ±l bakÄ±lÄ±r",COZUM
+"Ã§aresine nasÄ±l bakÄ±lÄ±r usta",COZUM
+"kardeÅŸim Ã§aresine nasÄ±l bakÄ±lÄ±r yardÄ±m",COZUM
+"kurtarÄ±lÄ±r mÄ± ki bu",DURUM_DEGERLENDIRME
+"kurtarÄ±lÄ±r mÄ± ki bu sence?",DURUM_DEGERLENDIRME
+"bakabilir misin kurtarÄ±lÄ±r mÄ± ki bu sence?",DURUM_DEGERLENDIRME
+"Ã¶ldÃ¼ mÃ¼",DURUM_DEGERLENDIRME
+"merhaba Ã¶ldÃ¼ mÃ¼",DURUM_DEGERLENDIRME
+"Ã¶lÃ¼r mÃ¼",DURUM_DEGERLENDIRME
+"Ã¶lÃ¼r mÃ¼ sence?",DURUM_DEGERLENDIRME
+"merhaba Ã¶lÃ¼r mÃ¼ lÃ¼tfen",DURUM_DEGERLENDIRME
+"kurudu gitti neden",NEDEN_ANALIZI
+"sÃ¶yler misin kurudu gitti neden",NEDEN_ANALIZI
+"kurudu gitti neden ya",NEDEN_ANALIZI
+"yapraklar niye bÃ¼zÃ¼ÅŸtÃ¼",NEDEN_ANALIZI
+"yapraklar niye bÃ¼zÃ¼ÅŸtÃ¼ lÃ¼tfen",NEDEN_ANALIZI
+"hastalÄ±ÄŸÄ±n geliÅŸmemesi iÃ§in ne yapsam",ONLEM
+"ilerlemesin diye napak",ONLEM
+"ilerlemesin diye napak hocam",ONLEM
+"bakabilir misin ilerlemesin diye napak acil",ONLEM
+"gÃ¶rÃ¼nÃ¼ÅŸÃ¼ nasÄ±l sence",DURUM_DEGERLENDIRME
+"gÃ¶rÃ¼nÃ¼ÅŸÃ¼ nasÄ±l sence ya",DURUM_DEGERLENDIRME
+"nasÄ±l engellerim ilerlemesini",ONLEM
+"nasÄ±l engellerim ilerlemesini usta",ONLEM
+"usta nasÄ±l engellerim ilerlemesini bekliyorum",ONLEM
+"nasÄ± engellrim ilrlemesini",ONLEM
+"nasÄ±l durdururum",ONLEM
+"bunun kÃ¶keni ne",NEDEN_ANALIZI
+"usta bunun kÃ¶keni ne lÃ¼tfen",NEDEN_ANALIZI
+"nasÄ± geÃ§er",COZUM
+"nasÄ± geÃ§er acil",COZUM
+"nasÄ±l iyileÅŸir",COZUM
+"acil nasÄ±l iyileÅŸir",COZUM
+"nasÄ±l iyileÅŸir ya",COZUM
+"hocam nasÄ±l dÃ¼zelir acil",COZUM
+"hangi ilacÄ± sÄ±kmalÄ±yÄ±m",MUDAHALE_ILAC
+"lÃ¼tfen hangi ilacÄ± sÄ±kmalÄ±yÄ±m",MUDAHALE_ILAC
+"kÃ¼kÃ¼rt atsam mÄ±",MUDAHALE_ILAC
+"gÃ¼bre versem mi",MUDAHALE_ILAC
+"sÃ¶yler misin gÃ¼bre versem mi",MUDAHALE_ILAC
+"gÃ¼bre versem mi usta",MUDAHALE_ILAC
+"hangi ilacÄ± kullansam",MUDAHALE_ILAC
+"usta hangi ilacÄ± kullansam",MUDAHALE_ILAC
+"hangi ilacÄ± kullansam ya",MUDAHALE_ILAC
+"nasÄ±l korurum diÄŸerlerini",ONLEM
+"usta nasÄ±l korurum diÄŸerlerini ya",ONLEM
+"nasÄ± korurum diÄŸerlrini",ONLEM
+"bulaÅŸmasÄ±n diye napÄ±lÄ±r",ONLEM
+"bakabilir misin bulaÅŸmasÄ±n diye napÄ±lÄ±r",ONLEM
+"bulaÅŸmasÄ±n diye napÄ±lÄ±r sence?",ONLEM
+"baÅŸka yere geÃ§mesin",ONLEM
+"sÃ¶yler misin baÅŸka yere geÃ§mesin",ONLEM
+"baÅŸka yere geÃ§mesin ya",ONLEM
+"acil nasÄ±l kurtarÄ±rÄ±m",COZUM
+"nasÄ±l kurtarÄ±rÄ±m ne dersin",COZUM
+"bakabilir misin nasÄ±l kurtarÄ±rÄ±m ya",COZUM
+"usta Ã§aresi nedir",COZUM
+"Ã§aresi nedir acil",COZUM
+"buna napÄ±caz usta?",COZUM
+"merhaba buna napÄ±caz usta? sence?",COZUM
+"yapraklar kurudu napim?",COZUM
+"merhaba yapraklar kurudu napim?",COZUM
+"yapraklar kurudu napim? hocam",COZUM
+"hocam yapraklar kurudu napim? sence?",COZUM
+"domatesler hastalandÄ± naapmam lazÄ±m?",COZUM
+"selam domatesler hastalandÄ± naapmam lazÄ±m?",COZUM
+"domatesler hastalandÄ± naapmam lazÄ±m? bekliyorum",COZUM
+"ilaÃ§lamak ÅŸart mÄ±",MUDAHALE_ILAC
+"selam ilaÃ§lamak ÅŸart mÄ±",MUDAHALE_ILAC
+"ne kadar ilaÃ§ sÄ±kayÄ±m",MUDAHALE_ILAC
+"yardÄ±m et ne kadar ilaÃ§ sÄ±kayÄ±m",MUDAHALE_ILAC
+"lÃ¼tfen ne kadar ilaÃ§ sÄ±kayÄ±m hocam",MUDAHALE_ILAC
+"hangi ilacÄ± kullanmam lazÄ±m",MUDAHALE_ILAC
+"lÃ¼tfen hangi ilacÄ± kullanmam lazÄ±m",MUDAHALE_ILAC
+"ilaÃ§ harici Ã§Ã¶zÃ¼m var mÄ±",MUDAHALE_ILAC
+"ilaÃ§ harici Ã§Ã¶zÃ¼m var mÄ± acil",MUDAHALE_ILAC
+"yan tarlaya geÃ§meden sÄ±nÄ±rÄ± nasÄ± Ã§izelim",ONLEM
+"suyu kesersem durur mu ya",ONLEM
+"lÃ¼tfen hastalÄ±k gelmeden napmak lazÄ±mdÄ± ki",ONLEM
+"fiÅŸini Ã§ekelim m bunun",DURUM_DEGERLENDIRME
+"hocam Ã¼stÃ¼ne aspirin eritip dÃ¶ksem",MUDAHALE_ILAC
+"lütfen hastalık gelmeden napmak lazımdı ki",ONLEM
+"fişini çekelim m bunun",DURUM_DEGERLENDIRME
+"hocam üstüne aspirin eritip döksem",MUDAHALE_ILAC
+"bakabilir misin üstüne aspirin eritip döksem lütfen",MUDAHALE_ILAC
+"nasıl toparlarız lütfen",COZUM
+"kurtarmak için ne yapmalı ne dersin",COZUM
+"bunu nasıl çözerim",COZUM
+"söyler misin bunu nasıl çözerim",COZUM
+"bunun ilacı nedir",MUDAHALE_ILAC
+"merhaba bunun ilacı nedir hocam",MUDAHALE_ILAC
+"ilaçlama yapmalı mıyım ne dersin",MUDAHALE_ILAC
+"ne uygulamam gerekiyor",COZUM
+"ne uygulayayım",COZUM
+"nasıl müdahale etmeliyim",COZUM
+"müdahale yöntemleri neler",COZUM
+"hangi ilacı uygulamalıyım",MUDAHALE_ILAC
+"ilaç uygulaması yapayım mı",MUDAHALE_ILAC

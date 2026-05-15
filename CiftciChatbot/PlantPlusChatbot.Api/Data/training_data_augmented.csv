@@ -1,0 +1,597 @@
+Text,Label
+"neden oldu bu",NEDEN_ANALIZI
+"usta neden oldu bu",NEDEN_ANALIZI
+"niye oldu",NEDEN_ANALIZI
+"niye oldu usta",NEDEN_ANALIZI
+"sebebi ne",NEDEN_ANALIZI
+"sebebi nedir",NEDEN_ANALIZI
+"nereden geldi",NEDEN_ANALIZI
+"yardım et nereden geldi",NEDEN_ANALIZI
+"nereden çıktı",NEDEN_ANALIZI
+"söyler misin nereden çıktı",NEDEN_ANALIZI
+"nereden çıktı lütfen",NEDEN_ANALIZI
+"usta nereden çıktı bekliyorum",NEDEN_ANALIZI
+"kaynağı ne",NEDEN_ANALIZI
+"usta kaynağı ne",NEDEN_ANALIZI
+"nasıl oldu bu",NEDEN_ANALIZI
+"hocam nasıl oldu bu",NEDEN_ANALIZI
+"nasıl oldu bu yardım",NEDEN_ANALIZI
+"merhaba nasıl oldu bu acil",NEDEN_ANALIZI
+"ne sebep oldu",NEDEN_ANALIZI
+"ne sebep oldu ya",NEDEN_ANALIZI
+"ne zaman başladı",NEDEN_ANALIZI
+"selam ne zaman başladı",NEDEN_ANALIZI
+"ne zaman başladı acil",NEDEN_ANALIZI
+"neyin belirtisi",NEDEN_ANALIZI
+"hocam neyin belirtisi",NEDEN_ANALIZI
+"lütfen neyin belirtisi acil",NEDEN_ANALIZI
+"neden bu hale geldi",NEDEN_ANALIZI
+"niye böyle oldu",NEDEN_ANALIZI
+"bunun sebebi nedir",NEDEN_ANALIZI
+"bunun sebebi nedir usta",NEDEN_ANALIZI
+"nereden kaynaklanıyor",NEDEN_ANALIZI
+"nasıl çıktı bu",NEDEN_ANALIZI
+"nasıl çıktı bu bekliyorum",NEDEN_ANALIZI
+"neden sarardı yapraklar",NEDEN_ANALIZI
+"hocam neden sarardı yapraklar",NEDEN_ANALIZI
+"neden döküldü",NEDEN_ANALIZI
+"yardım et neden döküldü",NEDEN_ANALIZI
+"neden küflendi",NEDEN_ANALIZI
+"acil neden küflendi",NEDEN_ANALIZI
+"bakabilir misin neden küflendi ne dersin",NEDEN_ANALIZI
+"nasıl bulaştı",NEDEN_ANALIZI
+"nereden bulaştı",NEDEN_ANALIZI
+"usta nereden bulaştı",NEDEN_ANALIZI
+"neden bu kadar hızlı yayıldı",NEDEN_ANALIZI
+"bakabilir misin neden bu kadar hızlı yayıldı",NEDEN_ANALIZI
+"neden bu kadar hızlı yayıldı sence?",NEDEN_ANALIZI
+"selam neden bu kadar hızlı yayıldı usta",NEDEN_ANALIZI
+"bu lekeler neden oluştu",NEDEN_ANALIZI
+"hocam bu lekeler neden oluştu",NEDEN_ANALIZI
+"hocam bu lekeler neden oluştu acil",NEDEN_ANALIZI
+"neden böyle göründü",NEDEN_ANALIZI
+"ne yüzden böyle oldu",NEDEN_ANALIZI
+"ne yüzden böyle oldu acil",NEDEN_ANALIZI
+"hastalık nereden geldi",NEDEN_ANALIZI
+"hastalık nereden geldi yardım",NEDEN_ANALIZI
+"niye bu kadar çoğaldı",NEDEN_ANALIZI
+"söyler misin niye bu kadar çoğaldı",NEDEN_ANALIZI
+"söyler misin niye bu kadar çoğaldı ne dersin",NEDEN_ANALIZI
+"bu neden olur",NEDEN_ANALIZI
+"lütfen bu neden olur",NEDEN_ANALIZI
+"neden bu bitkide oldu",NEDEN_ANALIZI
+"bakabilir misin neden bu bitkide oldu yardım",NEDEN_ANALIZI
+"böyle bir şey neden olur ki",NEDEN_ANALIZI
+"usta böyle bir şey neden olur ki",NEDEN_ANALIZI
+"nasıl başladı bu hastalık",NEDEN_ANALIZI
+"usta nasıl başladı bu hastalık",NEDEN_ANALIZI
+"nasıl başladı bu hastalık hocam",NEDEN_ANALIZI
+"kardeşim nasıl başladı bu hastalık hocam",NEDEN_ANALIZI
+"nası başladı bu hastalık",NEDEN_ANALIZI
+"bu hastalık nasıl çıkar",NEDEN_ANALIZI
+"bu hastalık nasıl çıkar bekliyorum",NEDEN_ANALIZI
+"usta bu hastalık nasıl çıkar lütfen",NEDEN_ANALIZI
+"bunun nedeni neydi",NEDEN_ANALIZI
+"bunun nedeni neydi sence?",NEDEN_ANALIZI
+"ne yol açtı buna",NEDEN_ANALIZI
+"bakabilir misin ne yol açtı buna bekliyorum",NEDEN_ANALIZI
+"neden bu kadar kötü oldu",NEDEN_ANALIZI
+"neden bu kadar kötü oldu ya",NEDEN_ANALIZI
+"söyler misin neden bu kadar kötü oldu sence?",NEDEN_ANALIZI
+"ne yapmalıyım",COZUM
+"ne yapmalıyım yardım",COZUM
+"ne yapayım",COZUM
+"usta ne yapayım",COZUM
+"nasıl kurtarırım",COZUM
+"hocam nasıl kurtarırım",COZUM
+"söyler misin nasıl kurtarırım yardım",COZUM
+"nası kurtarırım",COZUM
+"çaresi nedir",COZUM
+"kardeşim çaresi nedir",COZUM
+"çaresi nedir bekliyorum",COZUM
+"yardım et",COZUM
+"yardım et usta",COZUM
+"usta yardım et yardım",COZUM
+"ne yapabilirim",COZUM
+"acil ne yapabilirim",COZUM
+"nasıl düzeltebilirim",COZUM
+"usta nasıl düzeltebilirim",COZUM
+"nasıl düzeltebilirim lütfen",COZUM
+"nasıl kurtarılır",COZUM
+"nasıl tedavi edilir",COZUM
+"kardeşim nasıl tedavi edilir",COZUM
+"ne yapılır bu durumda",COZUM
+"bakabilir misin ne yapılır bu durumda",COZUM
+"merhaba ne yapılır bu durumda acil",COZUM
+"nasıl geçer bu",COZUM
+"lütfen nasıl geçer bu",COZUM
+"hocam nasıl geçer bu usta",COZUM
+"nası geçer bu",COZUM
+"nasıl düzelir",COZUM
+"nasıl düzelir yardım",COZUM
+"hocam nasıl düzelir ne dersin",COZUM
+"çözüm nedir",COZUM
+"çözüm nedir hocam",COZUM
+"tedavi var mı",COZUM
+"selam tedavi var mı",COZUM
+"tedavi var mı sence?",COZUM
+"önlem ne almalıyım",COZUM
+"hocam önlem ne almalıyım",COZUM
+"önlem ne almalıyım usta",COZUM
+"toparlar mı bu bitki",COZUM
+"toparlar mı bu bitki ya",COZUM
+"kurtarabilirim bunu",COZUM
+"hocam kurtarabilirim bunu",COZUM
+"selam kurtarabilirim bunu bekliyorum",COZUM
+"düzeltebilir miyim",COZUM
+"düzeltebilir miyim hocam",COZUM
+"iyileşir mi",COZUM
+"usta iyileşir mi",COZUM
+"iyileşir mi acil",COZUM
+"ne yapmam lazım",COZUM
+"lütfen ne yapmam lazım",COZUM
+"ne yapmam lazım hocam",COZUM
+"çare var mı",COZUM
+"yardım et çare var mı usta",COZUM
+"nasıl iyileştiririm",COZUM
+"nasıl iyileştiririm bekliyorum",COZUM
+"ne yapacağım",COZUM
+"ne yapacağım yardım",COZUM
+"nasıl kurtaracağım",COZUM
+"acil nasıl kurtaracağım",COZUM
+"yardım et nasıl kurtaracağım yardım",COZUM
+"bitkiyi nasıl kurtarırım",COZUM
+"hastalıktan nasıl kurtulur",COZUM
+"kardeşim hastalıktan nasıl kurtulur ne dersin",COZUM
+"bitkim ölüyor ne yapayım",COZUM
+"kardeşim bitkim ölüyor ne yapayım",COZUM
+"acil ne yapmalıyım",COZUM
+"acil ne yapmalıyım bekliyorum",COZUM
+"hemen ne yapmalıyım",COZUM
+"söyler misin hemen ne yapmalıyım",COZUM
+"hemen ne yapmalıyım ya",COZUM
+"yardım et hemen ne yapmalıyım ne dersin",COZUM
+"çabuk ne yapayım",COZUM
+"çabuk ne yapayım ya",COZUM
+"yardım et çabuk ne yapayım acil",COZUM
+"bir an önce ne yapmalı",COZUM
+"nasıl önlem alırım",COZUM
+"hocam nasıl önlem alırım",COZUM
+"söyler misin nasıl önlem alırım yardım",COZUM
+"çözüm önerisi nedir",COZUM
+"usta çözüm önerisi nedir",COZUM
+"çözüm önerisi nedir ne dersin",COZUM
+"bitkiyi nasıl kurtarabilirim",COZUM
+"bitkiyi nasıl kurtarabilirim lütfen",COZUM
+"bu durumdan nasıl çıkabilirim",COZUM
+"acil bu durumdan nasıl çıkabilirim",COZUM
+"bu durumdan nasıl çıkabilirim sence?",COZUM
+"merhaba bu durumdan nasıl çıkabilirim hocam",COZUM
+"bu durumdan nası çıkabilirim",COZUM
+"bu normal mi",DURUM_DEGERLENDIRME
+"söyler misin bu normal mi",DURUM_DEGERLENDIRME
+"bu normal mi yardım",DURUM_DEGERLENDIRME
+"sorun var mı",DURUM_DEGERLENDIRME
+"bakabilir misin sorun var mı",DURUM_DEGERLENDIRME
+"sorun var mı acil",DURUM_DEGERLENDIRME
+"bakabilir misin sorun var mı yardım",DURUM_DEGERLENDIRME
+"ciddi mi bu",DURUM_DEGERLENDIRME
+"ciddi mi bu acil",DURUM_DEGERLENDIRME
+"ciddi m bu",DURUM_DEGERLENDIRME
+"tehlikeli mi",DURUM_DEGERLENDIRME
+"tehlikeli mi bekliyorum",DURUM_DEGERLENDIRME
+"hocam tehlikeli mi yardım",DURUM_DEGERLENDIRME
+"ölüyor mu bu bitki",DURUM_DEGERLENDIRME
+"merhaba ölüyor mu bu bitki",DURUM_DEGERLENDIRME
+"usta ölüyor mu bu bitki yardım",DURUM_DEGERLENDIRME
+"mahvoldu mu",DURUM_DEGERLENDIRME
+"hocam mahvoldu mu",DURUM_DEGERLENDIRME
+"mahvoldu mu ya",DURUM_DEGERLENDIRME
+"bitki kötü mü",DURUM_DEGERLENDIRME
+"bitki kötü mü acil",DURUM_DEGERLENDIRME
+"durum nedir",DURUM_DEGERLENDIRME
+"durum nedir bekliyorum",DURUM_DEGERLENDIRME
+"selam durum nedir bekliyorum",DURUM_DEGERLENDIRME
+"ne kadar kötü",DURUM_DEGERLENDIRME
+"yardım et ne kadar kötü",DURUM_DEGERLENDIRME
+"normal mi bu görünüm",DURUM_DEGERLENDIRME
+"söyler misin normal mi bu görünüm",DURUM_DEGERLENDIRME
+"normal mi bu görünüm ne dersin",DURUM_DEGERLENDIRME
+"kötü mü bu",DURUM_DEGERLENDIRME
+"söyler misin kötü mü bu",DURUM_DEGERLENDIRME
+"kardeşim kötü mü bu yardım",DURUM_DEGERLENDIRME
+"sıkıntı var mı",DURUM_DEGERLENDIRME
+"selam sıkıntı var mı",DURUM_DEGERLENDIRME
+"sıkıntı var mı acil",DURUM_DEGERLENDIRME
+"neler oluyor bitkiye",DURUM_DEGERLENDIRME
+"neler oluyor bitkiye usta",DURUM_DEGERLENDIRME
+"kurtulur mu bu bitki",DURUM_DEGERLENDIRME
+"ne durumda bitki",DURUM_DEGERLENDIRME
+"ne durumda bitki hocam",DURUM_DEGERLENDIRME
+"nasıl görünüyor sana göre",DURUM_DEGERLENDIRME
+"nasıl görünüyor sana göre sence?",DURUM_DEGERLENDIRME
+"nası görünüyor sana göre",DURUM_DEGERLENDIRME
+"iyi mi bu durum",DURUM_DEGERLENDIRME
+"merhaba iyi mi bu durum",DURUM_DEGERLENDIRME
+"acaba bir şey var mı",DURUM_DEGERLENDIRME
+"usta acaba bir şey var mı",DURUM_DEGERLENDIRME
+"merhaba acaba bir şey var mı sence?",DURUM_DEGERLENDIRME
+"sanki sorun var gibi",DURUM_DEGERLENDIRME
+"sanki sorun var gibi hocam",DURUM_DEGERLENDIRME
+"usta sanki sorun var gibi usta",DURUM_DEGERLENDIRME
+"galiba bir şeyler var",DURUM_DEGERLENDIRME
+"bakabilir misin galiba bir şeyler var",DURUM_DEGERLENDIRME
+"analiz et şunu",DURUM_DEGERLENDIRME
+"analiz et şunu usta",DURUM_DEGERLENDIRME
+"usta analiz et şunu ya",DURUM_DEGERLENDIRME
+"hastalık var mı",DURUM_DEGERLENDIRME
+"hastalık var mı ne dersin",DURUM_DEGERLENDIRME
+"bu ciddi bir şey mi",DURUM_DEGERLENDIRME
+"tehlike var mı",DURUM_DEGERLENDIRME
+"bitkide sorun var mı",DURUM_DEGERLENDIRME
+"bitkide sorun var mı lütfen",DURUM_DEGERLENDIRME
+"normalden farklı mı",DURUM_DEGERLENDIRME
+"hocam normalden farklı mı",DURUM_DEGERLENDIRME
+"ölür mü bu bitki",DURUM_DEGERLENDIRME
+"söyler misin ölür mü bu bitki",DURUM_DEGERLENDIRME
+"gidiyor mu bu bitki",DURUM_DEGERLENDIRME
+"hocam gidiyor mu bu bitki",DURUM_DEGERLENDIRME
+"selam gidiyor mu bu bitki acil",DURUM_DEGERLENDIRME
+"bu ne kadar ilerliyor",DURUM_DEGERLENDIRME
+"durum değerlendirmesi yap",DURUM_DEGERLENDIRME
+"lütfen durum değerlendirmesi yap",DURUM_DEGERLENDIRME
+"bu hastalık ne kadar tehlikeli",DURUM_DEGERLENDIRME
+"söyler misin bu hastalık ne kadar tehlikeli",DURUM_DEGERLENDIRME
+"bu hastalık ne kadar tehlikeli hocam",DURUM_DEGERLENDIRME
+"bitkinin durumu nedir",DURUM_DEGERLENDIRME
+"bitkinin durumu nedir ne dersin",DURUM_DEGERLENDIRME
+"tarlanın durumu nasıl",DURUM_DEGERLENDIRME
+"söyler misin tarlanın durumu nasıl",DURUM_DEGERLENDIRME
+"selam tarlanın durumu nasıl ya",DURUM_DEGERLENDIRME
+"kötüye mi gidiyor",DURUM_DEGERLENDIRME
+"hangi ilaç kullanayım",MUDAHALE_ILAC
+"lütfen hangi ilaç kullanayım",MUDAHALE_ILAC
+"söyler misin hangi ilaç kullanayım acil",MUDAHALE_ILAC
+"ne sıkayım",MUDAHALE_ILAC
+"kardeşim ne sıkayım acil",MUDAHALE_ILAC
+"ilaç gerekli mi",MUDAHALE_ILAC
+"kardeşim ilaç gerekli mi",MUDAHALE_ILAC
+"ne atmalıyım",MUDAHALE_ILAC
+"ilaç önerisi ver",MUDAHALE_ILAC
+"hangi zehir kullanmalıyım",MUDAHALE_ILAC
+"hangi zehir kullanmalıyım lütfen",MUDAHALE_ILAC
+"ne ilaç kullanayım",MUDAHALE_ILAC
+"ilaçlamalı mıyım",MUDAHALE_ILAC
+"selam ilaçlamalı mıyım",MUDAHALE_ILAC
+"ilaçlamalı mıyım ya",MUDAHALE_ILAC
+"hocam ilaçlamalı mıyım lütfen",MUDAHALE_ILAC
+"ilaç lazım mı",MUDAHALE_ILAC
+"fungisit lazım mı",MUDAHALE_ILAC
+"acil fungisit lazım mı",MUDAHALE_ILAC
+"pestisit öner",MUDAHALE_ILAC
+"pestisit öner usta",MUDAHALE_ILAC
+"gübre atayım mı",MUDAHALE_ILAC
+"yardım et gübre atayım mı",MUDAHALE_ILAC
+"bakabilir misin gübre atayım mı acil",MUDAHALE_ILAC
+"kimyasal ilaç gerekir mi",MUDAHALE_ILAC
+"lütfen kimyasal ilaç gerekir mi lütfen",MUDAHALE_ILAC
+"sprey yapalım mı",MUDAHALE_ILAC
+"acil sprey yapalım mı",MUDAHALE_ILAC
+"sprey yapalım mı acil",MUDAHALE_ILAC
+"akarisit kullanayım mı",MUDAHALE_ILAC
+"lütfen akarisit kullanayım mı",MUDAHALE_ILAC
+"akarisit kullanayım mı usta",MUDAHALE_ILAC
+"bakterisit gerekiyor mu",MUDAHALE_ILAC
+"bakterisit gerekiyor mu yardım",MUDAHALE_ILAC
+"ilaç adı söyle",MUDAHALE_ILAC
+"bakabilir misin ilaç adı söyle",MUDAHALE_ILAC
+"ilaç adı söyle hocam",MUDAHALE_ILAC
+"hangi ilacı kullanayım",MUDAHALE_ILAC
+"ne tür ilaç atmalıyım",MUDAHALE_ILAC
+"bakabilir misin ne tür ilaç atmalıyım",MUDAHALE_ILAC
+"ne tür ilaç atmalıyım bekliyorum",MUDAHALE_ILAC
+"ziraat ilacı öner",MUDAHALE_ILAC
+"hangi tarım ilacı",MUDAHALE_ILAC
+"acil hangi tarım ilacı",MUDAHALE_ILAC
+"hangi tarım ilacı sence?",MUDAHALE_ILAC
+"acil hangi tarım ilacı lütfen",MUDAHALE_ILAC
+"ilaç tavsiyesi ver",MUDAHALE_ILAC
+"ilaç tavsiyesi ver usta",MUDAHALE_ILAC
+"ne zaman ilaçlamalıyım",MUDAHALE_ILAC
+"selam ne zaman ilaçlamalıyım acil",MUDAHALE_ILAC
+"kaç kez ilaç yapayım",MUDAHALE_ILAC
+"merhaba kaç kez ilaç yapayım",MUDAHALE_ILAC
+"ilaçlama yapayım mı",MUDAHALE_ILAC
+"acil ilaçlama yapayım mı",MUDAHALE_ILAC
+"ilaçlama yapayım mı usta",MUDAHALE_ILAC
+"söyler misin ilaçlama yapayım mı bekliyorum",MUDAHALE_ILAC
+"kimyasal atayım mı",MUDAHALE_ILAC
+"zehir atayım mı",MUDAHALE_ILAC
+"kükürt sıkayım mı",MUDAHALE_ILAC
+"kükürt sıkayım mı bekliyorum",MUDAHALE_ILAC
+"bakır ilaç lazım mı",MUDAHALE_ILAC
+"bakır ilaç lazım mı usta",MUDAHALE_ILAC
+"bakabilir misin bakır ilaç lazım mı ya",MUDAHALE_ILAC
+"mantar ilacı gerekiyor mu",MUDAHALE_ILAC
+"mantar ilacı gerekiyor mu sence?",MUDAHALE_ILAC
+"acil mantar ilacı gerekiyor mu acil",MUDAHALE_ILAC
+"ilaç almam gerekiyor mu",MUDAHALE_ILAC
+"ilaç almam gerekiyor mu usta",MUDAHALE_ILAC
+"hangi kimyasalı kullanayım",MUDAHALE_ILAC
+"merhaba hangi kimyasalı kullanayım",MUDAHALE_ILAC
+"ilaçlama yapmalı mıyım",MUDAHALE_ILAC
+"ilaçlama yapmalı mıyım acil",MUDAHALE_ILAC
+"lütfen ilaçlama yapmalı mıyım ya",MUDAHALE_ILAC
+"tarım ilacı tavsiyesi",MUDAHALE_ILAC
+"tarım ilacı tavsiyesi hocam",MUDAHALE_ILAC
+"hangi ilacı sıksam geçer",MUDAHALE_ILAC
+"hangi ilacı sıksam geçer sence?",MUDAHALE_ILAC
+"ilaç programı lazım",MUDAHALE_ILAC
+"ilaç programı lazım ya",MUDAHALE_ILAC
+"ne tür bir kimyasal kullanmalı",MUDAHALE_ILAC
+"usta ne tür bir kimyasal kullanmalı",MUDAHALE_ILAC
+"yardım et ne tür bir kimyasal kullanmalı usta",MUDAHALE_ILAC
+"bu hastalığa hangi ilaç iyi gelir",MUDAHALE_ILAC
+"bu hastalığa hangi ilaç iyi gelir ne dersin",MUDAHALE_ILAC
+"ilaçlama takvimi var mı",MUDAHALE_ILAC
+"selam ilaçlama takvimi var mı",MUDAHALE_ILAC
+"nasıl düzelir bu bitki",COZUM
+"kurtarmak için ne yapmalı",COZUM
+"yardım et kurtarmak için ne yapmalı",COZUM
+"iyileşmesi için bir yol var mı",COZUM
+"acil müdahale ne olmalı",COZUM
+"usta acil müdahale ne olmalı yardım",COZUM
+"bitki elden gidiyor yardım",COZUM
+"lütfen bitki elden gidiyor yardım",COZUM
+"neden kurudu bu yapraklar",NEDEN_ANALIZI
+"bu lekenin kaynağı ne olabilir",NEDEN_ANALIZI
+"hastalık nasıl bulaşmış olabilir",NEDEN_ANALIZI
+"hastalık nasıl bulaşmış olabilir usta",NEDEN_ANALIZI
+"hastalık nası bulaşmış olabilir",NEDEN_ANALIZI
+"hava durumundan mı oldu acaba",NEDEN_ANALIZI
+"hava durumundan mı oldu acaba ya",NEDEN_ANALIZI
+"lütfen hava durumundan mı oldu acaba sence?",NEDEN_ANALIZI
+"toprakla mı alakalı bu sorun",NEDEN_ANALIZI
+"kardeşim toprakla mı alakalı bu sorun",NEDEN_ANALIZI
+"toprakla mı alakalı bu sorun bekliyorum",NEDEN_ANALIZI
+"bitkinin hali ne böyle",DURUM_DEGERLENDIRME
+"sence durum çok mu vahim",DURUM_DEGERLENDIRME
+"hocam sence durum çok mu vahim",DURUM_DEGERLENDIRME
+"sence durum çok mu vahim acil",DURUM_DEGERLENDIRME
+"kardeşim sence durum çok mu vahim hocam",DURUM_DEGERLENDIRME
+"tarlanın genel sağlığı nasıl",DURUM_DEGERLENDIRME
+"tarlanın genel sağlığı nasıl bekliyorum",DURUM_DEGERLENDIRME
+"bu belirtiler normal mi değil mi",DURUM_DEGERLENDIRME
+"bu belirtiler normal mi değil mi usta",DURUM_DEGERLENDIRME
+"usta bu belirtiler normal mi değil mi yardım",DURUM_DEGERLENDIRME
+"bitkiyi kaybediyor muyuz",DURUM_DEGERLENDIRME
+"hocam bitkiyi kaybediyor muyuz",DURUM_DEGERLENDIRME
+"bu hastalığın diğer bitkilere sıçramaması için ne gibi önlemler almalıyım",ONLEM
+"yardım et bu hastalığın diğer bitkilere sıçramaması için ne gibi önlemler almalıyım",ONLEM
+"gelecek yıl aynı sorunu yaşamamak için ne yapabilirim",ONLEM
+"hocam gelecek yıl aynı sorunu yaşamamak için ne yapabilirim",ONLEM
+"hastalıktan korunmak adına kültürel önlemler nelerdir",ONLEM
+"hastalıktan korunmak adına kültürel önlemler nelerdir sence?",ONLEM
+"önleyici olarak ilaçlama yapmak mantıklı mı",ONLEM
+"önleyici olrak ilaçlama yapmak mantıklı mı",ONLEM
+"seraları nasıl havalandırmalıyım ki bu küf oluşmasın",ONLEM
+"selam seraları nasıl havalandırmalıyım ki bu küf oluşmasın lütfen",ONLEM
+"seneye nolcak nasıl koruncaz",ONLEM
+"selam seneye nolcak nasıl koruncaz",ONLEM
+"seneye nolcak nasıl koruncaz lütfen",ONLEM
+"diğerlerine bulaşmasın napak",ONLEM
+"acil diğerlerine bulaşmasın napak",ONLEM
+"bakabilir misin diğerlerine bulaşmasın napak acil",ONLEM
+"baştan ne yapmak lazımdı",ONLEM
+"usta baştan ne yapmak lazımdı",ONLEM
+"baştan ne yapmak lazımdı yardım",ONLEM
+"önlem olarak ne diyosun",ONLEM
+"önlem olarak ne diyosun lütfen",ONLEM
+"merhaba önlem olarak ne diyosun lütfen",ONLEM
+"yayılmasın diye napcaz",ONLEM
+"yardım et yayılmasın diye napcaz",ONLEM
+"yayılmasın diye napcaz usta",ONLEM
+"önüne nasıl geçeriz",ONLEM
+"önüne nasıl geçeriz sence?",ONLEM
+"tekrar etmesin diye",ONLEM
+"baştan engellemek için",ONLEM
+"kardeşim baştan engellemek için",ONLEM
+"korumak için",ONLEM
+"bakabilir misin korumak için",ONLEM
+"korumak için hocam",ONLEM
+"bulaşmasını durdurmak için",ONLEM
+"acil bulaşmasını durdurmak için",ONLEM
+"bulaşmasını durdurmak için yardım",ONLEM
+"seneye tarlayı nadasa mı bırakalım",ONLEM
+"tohumu mu değiştirek seneye",ONLEM
+"söyler misin tohumu mu değiştirek seneye",ONLEM
+"tohumu mu değiştirek seneye ya",ONLEM
+"yan tarlaya geçmeden sınırı nasıl çizelim",ONLEM
+"acil yan tarlaya geçmeden sınırı nasıl çizelim",ONLEM
+"suyu kesersem durur mu",ONLEM
+"yardım et suyu kesersem durur mu",ONLEM
+"hastalık gelmeden napmak lazımdı ki",ONLEM
+"söyler misin hastalık gelmeden napmak lazımdı ki",ONLEM
+"hastalık gelmeden napmak lazımdı ki ya",ONLEM
+"kardeşim hastalık gelmeden napmak lazımdı ki bekliyorum",ONLEM
+"nasıl korurum",ONLEM
+"nası korurum",ONLEM
+"koruyucu önlem",ONLEM
+"selam koruyucu önlem",ONLEM
+"bulaşmaması için",ONLEM
+"bakabilir misin bulaşmaması için",ONLEM
+"bulaşmaması için hocam",ONLEM
+"usta bulaşmaması için sence?",ONLEM
+"etrafına ne yapalım sıçramasın",ONLEM
+"etrafına ne yapalım sıçramasın lütfen",ONLEM
+"ileride olmaması için",ONLEM
+"ileride olmaması için acil",ONLEM
+"merhaba ileride olmaması için acil",ONLEM
+"bir daha başımıza gelmesin diye",ONLEM
+"kardeşim bir daha başımıza gelmesin diye",ONLEM
+"yardım et bir daha başımıza gelmesin diye ne dersin",ONLEM
+"korunma yolları",ONLEM
+"söyler misin korunma yolları",ONLEM
+"korunma yolları ne dersin",ONLEM
+"hastalık gelmeden önce",ONLEM
+"bakabilir misin hastalık gelmeden önce",ONLEM
+"usta hastalık gelmeden önce yardım",ONLEM
+"engellemenin yolu",ONLEM
+"engellemenin yolu sence?",ONLEM
+"nasıl engellerim",ONLEM
+"bunu önlemek için",ONLEM
+"usta bunu önlemek için",ONLEM
+"bunu önlemek için acil",ONLEM
+"tedbir olarak ne yapmalı",ONLEM
+"söyler misin tedbir olarak ne yapmalı sence?",ONLEM
+"kültürel önlem",ONLEM
+"selam kültürel önlem",ONLEM
+"hastalığın yayılmasını önlemek",ONLEM
+"selam hastalığın yayılmasını önlemek",ONLEM
+"etraftakilere geçmemesi için",ONLEM
+"yardım et etraftakilere geçmemesi için",ONLEM
+"etraftakilre geçmemesi için",ONLEM
+"gelecek sene için önlem",ONLEM
+"söyler misin gelecek sene için önlem",ONLEM
+"gelecek sene için önlem usta",ONLEM
+"kardeşim gelecek sene için önlem ne dersin",ONLEM
+"bulaşmayı durdurmak",ONLEM
+"kardeşim bulaşmayı durdurmak",ONLEM
+"bulaşmayı durdurmak acil",ONLEM
+"lütfen bulaşmayı durdurmak ya",ONLEM
+"önlem tavsiyesi",ONLEM
+"koruyucu ilaçlama şart mı",ONLEM
+"koruyucu ilaçlama şart mı bekliyorum",ONLEM
+"başka bitkiye geçmesin diye",ONLEM
+"başka bitkiye geçmesin diye lütfen",ONLEM
+"kurtarmak için ne yapıcam",COZUM
+"kurtarmak için ne yapıcam sence?",COZUM
+"yardım et kurtarmak için ne yapıcam ya",COZUM
+"lekelere ne yapıcam",COZUM
+"lekelere ne yapıcam lütfen",COZUM
+"fişini çekelim mi bunun",DURUM_DEGERLENDIRME
+"selam fişini çekelim mi bunun",DURUM_DEGERLENDIRME
+"fişini çekelim mi bunun usta",DURUM_DEGERLENDIRME
+"üstüne aspirin eritip döksem",MUDAHALE_ILAC
+"selam üstüne aspirin eritip döksem",MUDAHALE_ILAC
+"üstüne aspirin eritip döksem geçer mi",MUDAHALE_ILAC
+"üstüne aspirin eritip döksem geçer mi acil",MUDAHALE_ILAC
+"söyler misin üstüne aspirin eritip döksem geçer mi lütfen",MUDAHALE_ILAC
+"suyuna çamaşır suyu katsam",MUDAHALE_ILAC
+"bu saatten sonra adam olmaz",DURUM_DEGERLENDIRME
+"adam olur mu",DURUM_DEGERLENDIRME
+"adam olur mu ne dersin",DURUM_DEGERLENDIRME
+"usta adam olur mu acil",DURUM_DEGERLENDIRME
+"gidişat nasıl",DURUM_DEGERLENDIRME
+"gidişat nasıl yardım",DURUM_DEGERLENDIRME
+"gidişat nası",DURUM_DEGERLENDIRME
+"nasıl toparlar",COZUM
+"merhaba nasıl toparlar",COZUM
+"nası toparlarız",COZUM
+"acil nası toparlarız",COZUM
+"hastalığın sebebi ne olabilir ki",NEDEN_ANALIZI
+"hocam hastalığın sebebi ne olabilir ki",NEDEN_ANALIZI
+"neden kaynaklı bu",NEDEN_ANALIZI
+"neden böyle sarı sarı",NEDEN_ANALIZI
+"hocam neden böyle sarı sarı",NEDEN_ANALIZI
+"ne tür zehir atmam lazım",MUDAHALE_ILAC
+"merhaba ne tür zehir atmam lazım",MUDAHALE_ILAC
+"yardım et ne tür zehir atmam lazım hocam",MUDAHALE_ILAC
+"ilacı nedir bunun",MUDAHALE_ILAC
+"ilacı nedir bunun acil",MUDAHALE_ILAC
+"usta ilacı nedir bunun acil",MUDAHALE_ILAC
+"ilacı var mı",MUDAHALE_ILAC
+"usta ilacı var mı",MUDAHALE_ILAC
+"bakabilir misin ilacı var mı sence?",MUDAHALE_ILAC
+"çare olarak ne kullanak",COZUM
+"çare olarak ne kullanak yardım",COZUM
+"çaresine nasıl bakılır",COZUM
+"selam çaresine nasıl bakılır",COZUM
+"çaresine nasıl bakılır usta",COZUM
+"kardeşim çaresine nasıl bakılır yardım",COZUM
+"kurtarılır mı ki bu",DURUM_DEGERLENDIRME
+"kurtarılır mı ki bu sence?",DURUM_DEGERLENDIRME
+"bakabilir misin kurtarılır mı ki bu sence?",DURUM_DEGERLENDIRME
+"öldü mü",DURUM_DEGERLENDIRME
+"merhaba öldü mü",DURUM_DEGERLENDIRME
+"ölür mü",DURUM_DEGERLENDIRME
+"ölür mü sence?",DURUM_DEGERLENDIRME
+"merhaba ölür mü lütfen",DURUM_DEGERLENDIRME
+"kurudu gitti neden",NEDEN_ANALIZI
+"söyler misin kurudu gitti neden",NEDEN_ANALIZI
+"kurudu gitti neden ya",NEDEN_ANALIZI
+"yapraklar niye büzüştü",NEDEN_ANALIZI
+"yapraklar niye büzüştü lütfen",NEDEN_ANALIZI
+"hastalığın gelişmemesi için ne yapsam",ONLEM
+"ilerlemesin diye napak",ONLEM
+"ilerlemesin diye napak hocam",ONLEM
+"bakabilir misin ilerlemesin diye napak acil",ONLEM
+"görünüşü nasıl sence",DURUM_DEGERLENDIRME
+"görünüşü nasıl sence ya",DURUM_DEGERLENDIRME
+"nasıl engellerim ilerlemesini",ONLEM
+"nasıl engellerim ilerlemesini usta",ONLEM
+"usta nasıl engellerim ilerlemesini bekliyorum",ONLEM
+"nası engellrim ilrlemesini",ONLEM
+"nasıl durdururum",ONLEM
+"bunun kökeni ne",NEDEN_ANALIZI
+"usta bunun kökeni ne lütfen",NEDEN_ANALIZI
+"nası geçer",COZUM
+"nası geçer acil",COZUM
+"nasıl iyileşir",COZUM
+"acil nasıl iyileşir",COZUM
+"nasıl iyileşir ya",COZUM
+"hocam nasıl düzelir acil",COZUM
+"hangi ilacı sıkmalıyım",MUDAHALE_ILAC
+"lütfen hangi ilacı sıkmalıyım",MUDAHALE_ILAC
+"kükürt atsam mı",MUDAHALE_ILAC
+"gübre versem mi",MUDAHALE_ILAC
+"söyler misin gübre versem mi",MUDAHALE_ILAC
+"gübre versem mi usta",MUDAHALE_ILAC
+"hangi ilacı kullansam",MUDAHALE_ILAC
+"usta hangi ilacı kullansam",MUDAHALE_ILAC
+"hangi ilacı kullansam ya",MUDAHALE_ILAC
+"nasıl korurum diğerlerini",ONLEM
+"usta nasıl korurum diğerlerini ya",ONLEM
+"nası korurum diğerlrini",ONLEM
+"bulaşmasın diye napılır",ONLEM
+"bakabilir misin bulaşmasın diye napılır",ONLEM
+"bulaşmasın diye napılır sence?",ONLEM
+"başka yere geçmesin",ONLEM
+"söyler misin başka yere geçmesin",ONLEM
+"başka yere geçmesin ya",ONLEM
+"acil nasıl kurtarırım",COZUM
+"nasıl kurtarırım ne dersin",COZUM
+"bakabilir misin nasıl kurtarırım ya",COZUM
+"usta çaresi nedir",COZUM
+"çaresi nedir acil",COZUM
+"buna napıcaz usta?",COZUM
+"merhaba buna napıcaz usta? sence?",COZUM
+"yapraklar kurudu napim?",COZUM
+"merhaba yapraklar kurudu napim?",COZUM
+"yapraklar kurudu napim? hocam",COZUM
+"hocam yapraklar kurudu napim? sence?",COZUM
+"domatesler hastalandı naapmam lazım?",COZUM
+"selam domatesler hastalandı naapmam lazım?",COZUM
+"domatesler hastalandı naapmam lazım? bekliyorum",COZUM
+"ilaçlamak şart mı",MUDAHALE_ILAC
+"selam ilaçlamak şart mı",MUDAHALE_ILAC
+"ne kadar ilaç sıkayım",MUDAHALE_ILAC
+"yardım et ne kadar ilaç sıkayım",MUDAHALE_ILAC
+"lütfen ne kadar ilaç sıkayım hocam",MUDAHALE_ILAC
+"hangi ilacı kullanmam lazım",MUDAHALE_ILAC
+"lütfen hangi ilacı kullanmam lazım",MUDAHALE_ILAC
+"ilaç harici çözüm var mı",MUDAHALE_ILAC
+"ilaç harici çözüm var mı acil",MUDAHALE_ILAC
+"yan tarlaya geçmeden sınırı nası çizelim",ONLEM
+"suyu kesersem durur mu ya",ONLEM
+"lütfen hastalık gelmeden napmak lazımdı ki",ONLEM
+"fişini çekelim m bunun",DURUM_DEGERLENDIRME
+"hocam üstüne aspirin eritip döksem",MUDAHALE_ILAC
+"bakabilir misin üstüne aspirin eritip döksem lütfen",MUDAHALE_ILAC
+"nası toparlarız lütfen",COZUM
+"kurtarmak için ne yapmalı ne dersin",COZUM
+"bunu nasıl çözerim",COZUM
+"söyler misin bunu nasıl çözerim",COZUM
+"bunun ilacı nedir",MUDAHALE_ILAC
+"merhaba bunun ilacı nedir hocam",MUDAHALE_ILAC
+"ilaçlama yapmalı mıyım ne dersin",MUDAHALE_ILAC
