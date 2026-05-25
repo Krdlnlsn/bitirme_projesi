@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AgricultureChatbot</name>
+    </assembly>
+    <members>
+        <member name="T:AgricultureChatbot.Application.Services.AgricultureChatbotService">
+             <summary>
+             Teknik Şartname V2 – Ziraat Mühendisi Servis Katmanı.
+             Giriş: Label, Question, Confidence | Çıkış: { "answer": "...", "redirectToFarmer": bool }
+            
+             Kural seti:
+               1. Tarım dışı soru → reddet.
+               2. Farklı bitki / farklı hastalık sorusu → "Bu soru analiz ettiğim hastalıkla ilgili değil" mesajı.
+               3. Geleneksel / günlük tarım sorusu → RedirectToFarmer = true ile çiftçi moduna yönlendir.
+               4. Teknik soru (ilaç, etken madde, tedavi yöntemi vb.) → Ziraat Mühendisi cevap verir.
+             </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.GetEngineerAnswerAsync(AgricultureChatbot.Domain.Models.ChatRequest)">
+            <summary>
+            Teknik Şartname V2 Bölüm 4.1 – Ziraat Mühendisi Servisi.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.Normalize(System.String)">
+            <summary>
+            Türkçe karakterleri ASCII'ye indirger; küçük harfe çevirir.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.IsAgriculturalQuery(System.String)">
+            <summary>
+            Tarım dışı (yasak konu) sorular için false döner.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.CheckOffTopicQuestion(System.String,System.String,AgricultureChatbot.Domain.Models.DiseaseInfo)">
+            <summary>
+            Kullanıcının analiz edilen hastalık/bitkiyle ilgisi olmayan bir bitki/hastalık
+            sorduğunu tespit eder. Tespit edilirse reddedici bir ChatAnswer döner; aksi hâlde null.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.IsTraditionalFarmingQuestion(System.String)">
+            <summary>
+            Sorunun geleneksel / pratik tarım sorusu olup olmadığını kontrol eder.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.IsTechnicalQuestion(System.String)">
+            <summary>
+            Sorunun teknik (ilaç, etken madde, tedavi yöntemi vb.) soru olup olmadığını kontrol eder.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.GenerateAnswerAsync(AgricultureChatbot.Domain.Models.DiagnosisContext,System.String)">
+            <summary>
+            Veritabanındaki gerçek verileri kullanarak profesyonel teknik yanıt oluşturur.
+            Sadece analiz edilen hastalık bilgisi kullanılır.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.GetFarmerAnswerAsync(AgricultureChatbot.Domain.Models.ChatRequest)">
+            <summary>
+            Çiftçi Modu – Samimi, pratik, halk diliyle tarım danışmanlığı.
+            Sadece analiz edilen hastalık üzerinden cevap verir.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Services.AgricultureChatbotService.GenerateFarmerAnswerAsync(AgricultureChatbot.Domain.Models.DiagnosisContext,System.String)">
+            <summary>
+            Çiftçi persona'sıyla samimi ve pratik bir cevap oluşturur.
+            </summary>
+        </member>
+        <member name="T:AgricultureChatbot.Application.Strategies.EngineerStrategy">
+            <summary>
+            Teknik Şartname V2 – Ziraat Mühendisi Persona Stratejisi.
+            Confidence değerine göre sistem promptunu dinamik olarak oluşturur.
+            </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Application.Strategies.EngineerStrategy.GetSystemPromptWithConfidence(AgricultureChatbot.Domain.Models.DiagnosisContext,System.Double)">
+            <summary>
+            Confidence değerine göre uyarlanmış sistem promptu.
+            Teknik Şartname V2 Bölüm 4.1: "Güven oranı düşükse kullanıcıyı uyar; cevaplar confidence'a göre değişebilir."
+            </summary>
+        </member>
+        <member name="T:AgricultureChatbot.Controllers.ChatController">
+             <summary>
+             Teknik Şartname V2 – Bölüm 3 ve 4.1
+             Ziraat Mühendisi API
+             Sorumlu: Emirhan
+            
+             POST /api/chat
+             Giriş : { "label": "domates_erken_yaniklik", "question": "Hangi ilacı kullanmalıyım?", "confidence": 0.94, "mode": "engineer" }
+             Çıkış : { "answer": "...", "redirectToFarmer": false }
+            
+             mode = "engineer" → Ziraat Mühendisi (teknik, ilaç, tedavi)
+             mode = "farmer"   → Çiftçi (pratik, geleneksel, sulama, hasat vb.)
+             </summary>
+        </member>
+        <member name="M:AgricultureChatbot.Controllers.ChatController.Post(AgricultureChatbot.Domain.Models.ChatRequest)">
+            <summary>
+            Görüntü modeli çıktısına (label + confidence) ve kullanıcı sorusuna göre
+            seçilen persona'dan (Ziraat Mühendisi veya Çiftçi) yanıt döndürür.
+            </summary>
+            <param name="request">Label, Question, Confidence, Mode</param>
+            <returns>{ "answer": "...", "redirectToFarmer": bool }</returns>
+        </member>
+        <member name="T:AgricultureChatbot.Domain.Models.DiseaseInfo">
+            <summary>
+            Görüntü işleme modelinde tanımlanan hastalık/durum bilgisi.
+            </summary>
+        </member>
+        <member name="T:AgricultureChatbot.Domain.Models.DiagnosisContext">
+            <summary>
+            Görüntü işleme pipeline'ından gelen zenginleştirilmiş teşhis bağlamı.
+            </summary>
+        </member>
+        <member name="T:AgricultureChatbot.Domain.Models.ChatRequest">
+            <summary>
+            Teknik Şartname V2 – Bölüm 3 (Ziraat Mühendisi API):
+            POST /api/chat giriş parametreleri: Label (string), Question (string), Confidence (double)
+            </summary>
+        </member>
+        <member name="P:AgricultureChatbot.Domain.Models.ChatRequest.Label">
+            <summary>Görüntü modeli tarafından üretilen sınıf etiketi (örn: "domates_erken_yaniklik")</summary>
+        </member>
+        <member name="P:AgricultureChatbot.Domain.Models.ChatRequest.Question">
+            <summary>Kullanıcının sormak istediği soru ("Hangi ilacı kullanmalıyım?")</summary>
+        </member>
+        <member name="P:AgricultureChatbot.Domain.Models.ChatRequest.Confidence">
+            <summary>Görüntü modelinin güven oranı (0.0 – 1.0). Düşükse uyarı üretilir.</summary>
+        </member>
+        <member name="P:AgricultureChatbot.Domain.Models.ChatRequest.Mode">
+            <summary>Kullanıcı modası: "engineer" (Ziraat Mühendisi) veya "farmer" (Çiftçi). Varsayılan: engineer.</summary>
+        </member>
+        <member name="T:AgricultureChatbot.Domain.Models.ChatAnswer">
+            <summary>
+            Teknik Şartname V2 – Bölüm 3: Çıkış formatı { "answer": "string", "redirectToFarmer": bool }
+            </summary>
+        </member>
+        <member name="P:AgricultureChatbot.Domain.Models.ChatAnswer.RedirectToFarmer">
+            <summary>
+            true ise Flutter tarafı soruyu Çiftçi Moduna yönlendirmeli.
+            Geleneksel / gündelik tarım soruları için Ziraat Mühendisi bu bayrağı döner.
+            </summary>
+        </member>
+        <member name="T:AgricultureChatbot.Domain.Models.ConfidenceThresholds">
+            <summary>Confidence eşik sabitleri (Teknik Şartname V2 – Bölüm 4.1)</summary>
+        </member>
+        <member name="F:AgricultureChatbot.Domain.Models.ConfidenceThresholds.VeryLow">
+            <summary>Bu değerin altında kullanıcı uyarılır, cevap verilmez.</summary>
+        </member>
+        <member name="F:AgricultureChatbot.Domain.Models.ConfidenceThresholds.Low">
+            <summary>Bu değerin altında uyarı mesajı eklenir ama cevap yine de üretilir.</summary>
+        </member>
+        <member name="F:AgricultureChatbot.Domain.Models.ConfidenceThresholds.High">
+            <summary>Bu değerin üzerinde tam güven ile cevap verilir.</summary>
+        </member>
+    </members>
+</doc>
