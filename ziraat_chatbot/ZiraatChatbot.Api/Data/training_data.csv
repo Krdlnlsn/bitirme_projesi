@@ -1,0 +1,235 @@
+Text,Label
+"hastalığın belirtileri neler",TESHIS_VE_BELIRTILER
+"semptomlar neler",TESHIS_VE_BELIRTILER
+"nasıl bir görünümü var",TESHIS_VE_BELIRTILER
+"klinik belirtiler nelerdir",TESHIS_VE_BELIRTILER
+"yapraklarda ne gözlemleniyor",TESHIS_VE_BELIRTILER
+"lezyonlar nasıl görünüyor",TESHIS_VE_BELIRTILER
+"hastalık nasıl teşhis edilir",TESHIS_VE_BELIRTILER
+"tanı nasıl konulur",TESHIS_VE_BELIRTILER
+"ilk belirtiler nedir",TESHIS_VE_BELIRTILER
+"erken belirtiler nelerdir",TESHIS_VE_BELIRTILER
+"hastalığı nasıl ayırt ederim",TESHIS_VE_BELIRTILER
+"görsel belirti nedir",TESHIS_VE_BELIRTILER
+"nekrotik lekeler mi var",TESHIS_VE_BELIRTILER
+"klorozis var mı",TESHIS_VE_BELIRTILER
+"yaprak yanığı nasıl görünür",TESHIS_VE_BELIRTILER
+"meyvedeki belirtiler neler",TESHIS_VE_BELIRTILER
+"gövdedeki lezyonlar nasıl",TESHIS_VE_BELIRTILER
+"bitki nasıl etkileniyor",TESHIS_VE_BELIRTILER
+"hastalık ilerledikçe ne olur",TESHIS_VE_BELIRTILER
+"bitkide ne gözlemlenebilir",TESHIS_VE_BELIRTILER
+"teşhis kriterleri neler",TESHIS_VE_BELIRTILER
+"hastalık karakteristikleri nelerdir",TESHIS_VE_BELIRTILER
+"lezyon boyutu ne kadar",TESHIS_VE_BELIRTILER
+"sporlanma görülüyor mu",TESHIS_VE_BELIRTILER
+"yaprak altında ne var",TESHIS_VE_BELIRTILER
+"hastalığın patogenezi nedir",TESHIS_VE_BELIRTILER
+"bu hastalık nasıl anlaşılır",TESHIS_VE_BELIRTILER
+"hastalık nasıl tanımlanır",TESHIS_VE_BELIRTILER
+"hangi organ etkileniyor",TESHIS_VE_BELIRTILER
+"hastalığın şiddeti nasıl değerlendirilir",TESHIS_VE_BELIRTILER
+"meyve etkileniyor mu",TESHIS_VE_BELIRTILER
+"kök sistemine etkisi var mı",TESHIS_VE_BELIRTILER
+"ürün kalitesi nasıl etkileniyor",TESHIS_VE_BELIRTILER
+"verim kaybı ne kadar olabilir",TESHIS_VE_BELIRTILER
+"bu hastalık ne kadar ilerler",TESHIS_VE_BELIRTILER
+"hastalığın evresi nasıl belirlenir",TESHIS_VE_BELIRTILER
+"mikroskobik inceleme ne gösterir",TESHIS_VE_BELIRTILER
+"hangi doku etkileniyor",TESHIS_VE_BELIRTILER
+"hastalığın görsel skalası nedir",TESHIS_VE_BELIRTILER
+"patolojik değişiklikler neler",TESHIS_VE_BELIRTILER
+"etken nedir",ETIYOLOJI
+"hastalığa ne neden oluyor",ETIYOLOJI
+"patojen nedir",ETIYOLOJI
+"hangi mantar bu",ETIYOLOJI
+"hangi bakteri bu hastalığa yol açıyor",ETIYOLOJI
+"hastalığın kaynağı nedir",ETIYOLOJI
+"virüs mü mantar mı",ETIYOLOJI
+"hangi organizma bu hastalığa sebep oluyor",ETIYOLOJI
+"hastalığın biyolojisi nedir",ETIYOLOJI
+"nasıl bulaşıyor",ETIYOLOJI
+"nasıl yayılıyor",ETIYOLOJI
+"enfeksiyon süreci nasıl",ETIYOLOJI
+"hangi koşullarda gelişiyor",ETIYOLOJI
+"epidemi koşulları neler",ETIYOLOJI
+"hangi sıcaklıkta gelişiyor",ETIYOLOJI
+"nem etkisi var mı",ETIYOLOJI
+"sporlar nasıl yayılıyor",ETIYOLOJI
+"enfeksiyon döngüsü nasıl",ETIYOLOJI
+"hastalık döngüsü nedir",ETIYOLOJI
+"primer inokulum nedir",ETIYOLOJI
+"sekonder enfeksiyon nasıl olur",ETIYOLOJI
+"hastalık tohumla mı geliyor",ETIYOLOJI
+"topraktan mı bulaşıyor",ETIYOLOJI
+"rüzgarla mı yayılıyor",ETIYOLOJI
+"böcek vektörü var mı",ETIYOLOJI
+"vektörü nedir bu hastalığın",ETIYOLOJI
+"konukçu bitki hangisi",ETIYOLOJI
+"hastalığın epidemiyolojisi nedir",ETIYOLOJI
+"biyolojik döngüsü nedir",ETIYOLOJI
+"hangi çevre faktörü tetikliyor",ETIYOLOJI
+"iklim koşulları etkisi nedir",ETIYOLOJI
+"patojenik etken maddesi nedir",ETIYOLOJI
+"direnç mekanizması gelişiyor mu",ETIYOLOJI
+"hangi ırkı var bu hastalığın",ETIYOLOJI
+"fizyolojik ırklar nedir",ETIYOLOJI
+"patojen nasıl gelişiyor",ETIYOLOJI
+"enfeksiyon için kaç saat gerekli",ETIYOLOJI
+"inkubasyon süresi ne kadar",ETIYOLOJI
+"hastalığın latent dönemi nedir",ETIYOLOJI
+"fungusun biyolojisi nedir",ETIYOLOJI
+"bakterinin özellikleri neler",ETIYOLOJI
+"hangi ilaç kullanılır",KIMYASAL_MUCADELE
+"fungisit önerisi ver",KIMYASAL_MUCADELE
+"bakterisit gerekiyor mu",KIMYASAL_MUCADELE
+"hangi etken madde",KIMYASAL_MUCADELE
+"ilaç önerisi ver",KIMYASAL_MUCADELE
+"kimyasal mücadele nasıl yapılır",KIMYASAL_MUCADELE
+"ilaçlama protokolü nedir",KIMYASAL_MUCADELE
+"doz nedir",KIMYASAL_MUCADELE
+"uygulama dozu ne olmalı",KIMYASAL_MUCADELE
+"kaç günde bir ilaçlanır",KIMYASAL_MUCADELE
+"ilaçlama sıklığı ne olmalı",KIMYASAL_MUCADELE
+"hangi fungisit",KIMYASAL_MUCADELE
+"sistemik mi temas mı",KIMYASAL_MUCADELE
+"sistemik fungisit öner",KIMYASAL_MUCADELE
+"bakır içerikli ilaç mı",KIMYASAL_MUCADELE
+"mancozeb uygun mu",KIMYASAL_MUCADELE
+"azoksistrobin kullanayım mı",KIMYASAL_MUCADELE
+"kimyasal ilaç hangisi",KIMYASAL_MUCADELE
+"pestisit tavsiyesi",KIMYASAL_MUCADELE
+"akarisit öneri",KIMYASAL_MUCADELE
+"nematisit gerekli mi",KIMYASAL_MUCADELE
+"ilaç rotasyonu nasıl yapılır",KIMYASAL_MUCADELE
+"FRAC grubu hangisi",KIMYASAL_MUCADELE
+"direnç yönetimi nasıl yapılır",KIMYASAL_MUCADELE
+"PHI süresi ne kadar",KIMYASAL_MUCADELE
+"hasat öncesi güvenli süre nedir",KIMYASAL_MUCADELE
+"ilaç uygulaması ne zaman",KIMYASAL_MUCADELE
+"sabah mı akşam mı ilaçlama",KIMYASAL_MUCADELE
+"ilaçlama takvimi nedir",KIMYASAL_MUCADELE
+"profilaktik ilaçlama ne zaman başlamalı",KIMYASAL_MUCADELE
+"küratif ilaçlama mümkün mü",KIMYASAL_MUCADELE
+"yağmur sonrası ilaçlama gerekir mi",KIMYASAL_MUCADELE
+"strobilurin öner",KIMYASAL_MUCADELE
+"SDHI grubu ilaç hangisi",KIMYASAL_MUCADELE
+"bakır hidroksit dozajı nedir",KIMYASAL_MUCADELE
+"klorothalonil kullanılır mı",KIMYASAL_MUCADELE
+"iprodione uygun mu",KIMYASAL_MUCADELE
+"tebuconazole dozajı nedir",KIMYASAL_MUCADELE
+"difenokonazol etkili mi",KIMYASAL_MUCADELE
+"spiromesifen nerede kullanılır",KIMYASAL_MUCADELE
+"abamektin dozu nedir",KIMYASAL_MUCADELE
+"ilaç seçiminde ne dikkat edilir",KIMYASAL_MUCADELE
+"kayıtlı preparat hangisi",KIMYASAL_MUCADELE
+"BÜGEM listesinde var mı",KIMYASAL_MUCADELE
+"biyolojik mücadele mümkün mü",BIYOLOJIK_MUCADELE
+"doğal düşman var mı",BIYOLOJIK_MUCADELE
+"organik çözüm nedir",BIYOLOJIK_MUCADELE
+"biyopestisit öner",BIYOLOJIK_MUCADELE
+"Trichoderma kullanılır mı",BIYOLOJIK_MUCADELE
+"Bacillus subtilis etkili mi",BIYOLOJIK_MUCADELE
+"predatör akar kullanılır mı",BIYOLOJIK_MUCADELE
+"biyolojik ajan nedir",BIYOLOJIK_MUCADELE
+"organik sertifikalı çözüm",BIYOLOJIK_MUCADELE
+"organik tarımda ne kullanılır",BIYOLOJIK_MUCADELE
+"kimyasal kullanmadan çözüm",BIYOLOJIK_MUCADELE
+"biyolojik mücadele yöntemleri",BIYOLOJIK_MUCADELE
+"Phytoseiulus persimilis kullanılır mı",BIYOLOJIK_MUCADELE
+"Encarsia formosa etkili mi",BIYOLOJIK_MUCADELE
+"Beauveria bassiana nerede kullanılır",BIYOLOJIK_MUCADELE
+"Ampelomyces quisqualis ne işe yarar",BIYOLOJIK_MUCADELE
+"biyolojik ajan ne zaman uygulanır",BIYOLOJIK_MUCADELE
+"antagonist mikroorganizma öner",BIYOLOJIK_MUCADELE
+"doğal düşman salınımı nasıl yapılır",BIYOLOJIK_MUCADELE
+"IPM programında biyolojik ne kullanılır",BIYOLOJIK_MUCADELE
+"faydalı böcek kullanılır mı",BIYOLOJIK_MUCADELE
+"mikoriza faydalı mı",BIYOLOJIK_MUCADELE
+"Rhizobium inokulasyonu öner",BIYOLOJIK_MUCADELE
+"phosphonate uygulaması nedir",BIYOLOJIK_MUCADELE
+"SAR aktivasyonu nasıl yapılır",BIYOLOJIK_MUCADELE
+"sistemik edinilmiş direnç nedir",BIYOLOJIK_MUCADELE
+"kükürt tozu biyolojik mi",BIYOLOJIK_MUCADELE
+"potasyum bikarbonat işe yarar mı",BIYOLOJIK_MUCADELE
+"bitkisel ekstrakt kullanılır mı",BIYOLOJIK_MUCADELE
+"kimyasal alternatif nedir",BIYOLOJIK_MUCADELE
+"biyolojik ürün tavsiyeleri",BIYOLOJIK_MUCADELE
+"ilaçsız mücadele yöntemi",BIYOLOJIK_MUCADELE
+"organik yöntem ile tedavi",BIYOLOJIK_MUCADELE
+"nasıl önlenir",PROFILAKSI_VE_ONLEM
+"profilaktik önlem nedir",PROFILAKSI_VE_ONLEM
+"koruyucu önlemler nelerdir",PROFILAKSI_VE_ONLEM
+"gelecekte nasıl önlerim",PROFILAKSI_VE_ONLEM
+"bir daha çıkmaması için ne yapmalı",PROFILAKSI_VE_ONLEM
+"hastalık gelmeden ne yapılır",PROFILAKSI_VE_ONLEM
+"önleyici ilaçlama ne zaman",PROFILAKSI_VE_ONLEM
+"profilaktik fungisit programı",PROFILAKSI_VE_ONLEM
+"tohum dezenfeksiyonu nasıl yapılır",PROFILAKSI_VE_ONLEM
+"tohum ilaçlaması gerekiyor mu",PROFILAKSI_VE_ONLEM
+"sertifikalı tohum kullanmalı mıyım",PROFILAKSI_VE_ONLEM
+"dayanıklı çeşit öner",PROFILAKSI_VE_ONLEM
+"hangi çeşit daha dirençli",PROFILAKSI_VE_ONLEM
+"karantina önlemi gerekli mi",PROFILAKSI_VE_ONLEM
+"hastalığın yayılmasını nasıl önlerim",PROFILAKSI_VE_ONLEM
+"enfeksiyonu durdurmak için ne yapılır",PROFILAKSI_VE_ONLEM
+"diğer parsellere geçmemesi için",PROFILAKSI_VE_ONLEM
+"sağlıklı bitkiler etkilenmesin",PROFILAKSI_VE_ONLEM
+"riski nasıl azaltırım",PROFILAKSI_VE_ONLEM
+"hangi iklim önlemi alınmalı",PROFILAKSI_VE_ONLEM
+"nem kontrol yöntemi nedir",PROFILAKSI_VE_ONLEM
+"uyarı modeli kullanılır mı",PROFILAKSI_VE_ONLEM
+"hastalık tahmin sistemi nedir",PROFILAKSI_VE_ONLEM
+"erken uyarı sistemi nasıl çalışır",PROFILAKSI_VE_ONLEM
+"risk faktörleri neler",PROFILAKSI_VE_ONLEM
+"yüksek riskli dönem ne zaman",PROFILAKSI_VE_ONLEM
+"hastalık çıkış dönemleri ne zaman",PROFILAKSI_VE_ONLEM
+"profilaksi için hangi ilaç",PROFILAKSI_VE_ONLEM
+"önleyici bakır ilaçlaması ne zaman",PROFILAKSI_VE_ONLEM
+"havalandırma hastalığı önler mi",PROFILAKSI_VE_ONLEM
+"malç uygulaması hastalığı önler mi",PROFILAKSI_VE_ONLEM
+"enfeksiyona karşı hijyen önlemi",PROFILAKSI_VE_ONLEM
+"alet dezenfeksiyonu nasıl yapılır",PROFILAKSI_VE_ONLEM
+"karantina için ne yapılır",PROFILAKSI_VE_ONLEM
+"hastalık çıktığında karantina",PROFILAKSI_VE_ONLEM
+"imha zorunlu mu",PROFILAKSI_VE_ONLEM
+"enfekteli bitki ne yapılmalı",PROFILAKSI_VE_ONLEM
+"enfeksiyon kaynağını nasıl yok ederim",PROFILAKSI_VE_ONLEM
+"inokulum kaynağı nasıl azaltılır",PROFILAKSI_VE_ONLEM
+"ekim sıklığı önemli mi hastalık için",PROFILAKSI_VE_ONLEM
+"nasıl sularım",KULTUREL_YONLENDIRME
+"sulama düzeni nasıl olmalı",KULTUREL_YONLENDIRME
+"ne zaman sulayalım",KULTUREL_YONLENDIRME
+"ekim zamanı ne olmalı",KULTUREL_YONLENDIRME
+"ekimde ne dikkat edilmeli",KULTUREL_YONLENDIRME
+"toprak sürümü nasıl yapılır",KULTUREL_YONLENDIRME
+"gübreleme zamanı ne zaman",KULTUREL_YONLENDIRME
+"gübre dozu nedir",KULTUREL_YONLENDIRME
+"ekim nöbeti önerir misiniz",KULTUREL_YONLENDIRME
+"nadas gerekli mi",KULTUREL_YONLENDIRME
+"toprak işlemesi ne zaman",KULTUREL_YONLENDIRME
+"budama nasıl yapılır",KULTUREL_YONLENDIRME
+"hasat zamanı ne zaman",KULTUREL_YONLENDIRME
+"depolama koşulları nelerdir",KULTUREL_YONLENDIRME
+"yabancı ot kontrolü nasıl",KULTUREL_YONLENDIRME
+"damlama mı yağmurlama mı sulama",KULTUREL_YONLENDIRME
+"sık mı ekeceğim",KULTUREL_YONLENDIRME
+"ekim aralığı ne olmalı",KULTUREL_YONLENDIRME
+"fideler ne zaman şaşırtılır",KULTUREL_YONLENDIRME
+"hangi mevsimde ekilir",KULTUREL_YONLENDIRME
+"toprak hazırlığı nasıl yapılır",KULTUREL_YONLENDIRME
+"ph ayarlama nasıl yapılır",KULTUREL_YONLENDIRME
+"organik gübre mü kimyasal mı",KULTUREL_YONLENDIRME
+"kompost kullanılır mı",KULTUREL_YONLENDIRME
+"sera koşulları nasıl ayarlanır",KULTUREL_YONLENDIRME
+"sera havalandırması nasıl yapılır",KULTUREL_YONLENDIRME
+"kış aylarında bitki bakımı",KULTUREL_YONLENDIRME
+"don riskine karşı ne yapılır",KULTUREL_YONLENDIRME
+"verim artırmak için ne yapmalıyım",KULTUREL_YONLENDIRME
+"mahsul ne zaman olgunlaşır",KULTUREL_YONLENDIRME
+"nasıl hasat edilir",KULTUREL_YONLENDIRME
+"hangi gübre",KULTUREL_YONLENDIRME
+"azot mu potasyum mu",KULTUREL_YONLENDIRME
+"toprak analizi yaptıralım mı",KULTUREL_YONLENDIRME
+"çiftçi chatbotuna mı gideyim",KULTUREL_YONLENDIRME
+"kültürel önlem nedir",KULTUREL_YONLENDIRME
