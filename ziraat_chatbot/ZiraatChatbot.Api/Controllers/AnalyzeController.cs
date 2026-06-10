@@ -73,10 +73,7 @@ public class AnalyzeController : ControllerBase
         var (rawIntent, confidence, reasoning) = _intentService.DetectIntent(query.Text);
         var displayIntent = MlIntentService.ToDisplayName(rawIntent);
 
-        var uncertainPrefix = _intentService.IsLowConfidence(confidence)
-            ? "⚠️ Sorunuzun kapsamını tam belirleyemedim; aşağıdaki yanıt genel nitelikte olabilir. " +
-              "Daha spesifik soru formüle ederseniz daha isabetli bilgi sunabilirim:\n\n"
-            : string.Empty;
+        // Belirsizlik uyarısı kaldırıldı — confidence düşük olsa bile doğrudan yanıt ver
 
         // ─── Intent'e göre teknik yanıtlar ──────────────────────────────────
         bool isHealthy = query.DiseaseTag.ToLower().Contains("healthy") ||
@@ -142,7 +139,7 @@ public class AnalyzeController : ControllerBase
             Confidence   = confidence,
             Reasoning    = reasoning,
             DiseaseTitle = diseaseInfo.Title,
-            Answer       = uncertainPrefix + bodyMessage
+            Answer       = bodyMessage
         });
     }
 }
